@@ -73,7 +73,7 @@ Read the live `tag`, `trigger` and `variable` lists.
 
 - **Paused tags:** `paused: true`.
 - **Tags with no trigger:** `firingTriggerId` missing or empty. Leave out a tag that another tag uses as its `setupTag` or `teardownTag`; it fires through that tag.
-- **Retired tags:** `type: "ua"` (Universal Analytics).
+- **Retired tags:** any tag that sends to a `UA-` id (Universal Analytics).
 - **Expired schedules:** `scheduleEndMs` earlier than now.
 - **Unused triggers:** a `triggerId` that no tag lists in `firingTriggerId` or `blockingTriggerId`, and that no trigger group (`type: "triggerGroup"`) lists in its parameters.
 - **Unused variables:** a variable whose `{{name}}` appears nowhere in the JSON of the live tags, triggers and other variables.

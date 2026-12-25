@@ -213,7 +213,7 @@ For each move, compare the moving campaigns with the survivor. When a whole camp
 ## Step 7: the migration plan
 
 - **Order:** one move per week, the move with the least 91-day spend first, so the first one teaches the mechanics at the lowest cost. A move is one merge set or one split.
-- **Build week (before the first cutover):** everything is built paused. New ad groups and ads are created paused by the API. Keywords go into paused ad groups. Remove the blocking negatives in Google Ads, attach the shared lists, add the sitelinks.
+- **Build week (before the first cutover):** everything is built paused. New ad groups and ads are created paused by the API. Keywords go into paused ad groups. Remove the blocking negatives (`remove_negative_keywords`, once it is switched on, or in Google Ads), attach the shared lists in Google Ads, add the sitelinks.
 - **Cutover day (one per move, in one sitting):** enable the new ad groups and ads, pause the moving campaigns (and folded ad groups), then apply the new budget and the strategy or target change on the survivor. Paused, never removed: removing deletes the way back. Running old and new side by side puts the account in auction against itself, so do it the same day.
 - **Learning:** adding ad groups to a campaign changes what its bid strategy covers, and Google shows "Learning" for up to 7 days. Google advises judging a bid strategy over two conversion cycles or two weeks, whichever is longer. So weeks 1 and 2 are watched, not judged.
 
@@ -259,7 +259,7 @@ Only after the user says yes to the exact change. Show the full payload first, a
 | Cutover: budget, strategy, target | `update_campaign` with `budget_amount`; `bidding_strategy` plus `target_cpa`, or `clear_target=true` to drop a target | A shared budget changes for every campaign on it. |
 | Rollback | the same calls in reverse | |
 
-Removing a negative keyword and attaching a shared list are done in Google Ads.
+Removing a negative keyword uses `remove_negative_keywords`, which is off until an owner, admin or operator switches it on; otherwise it is done in Google Ads. Attaching a shared list is done in Google Ads.
 
 ## Rules
 

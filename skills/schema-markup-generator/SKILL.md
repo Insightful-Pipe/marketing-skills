@@ -33,7 +33,7 @@ Use the last 28 complete days, ending 2 days ago because Search Console data lag
 
 Every Search Console call goes through `query_data` with `platform="google-search-console"`. Rules the live API enforces:
 - **`searchAppearance` must be the only dimension.** Asked together with `page` or `query`, the API drops it without an error and returns plain page totals. Check that `meta.api_dimensions` in the response still lists `searchAppearance`. To see the pages behind one appearance, filter on it instead (step 1 below).
-- **Inspect one URL per call with `url_inspection`.** A single inspection came back in about 7 seconds in testing. `batch_url_inspection` is a shortcut, not the main path: batches of 5 and 8 timed out at 30 seconds, and even a 3-URL batch timed out once before a retry worked. If you use it, send at most 3 URLs, and when it times out, inspect those URLs one at a time instead of retrying the batch. Google allows 2,000 inspections a day per property.
+- **Inspect one URL per call with `url_inspection`.** A single inspection came back in about 7 seconds in testing. `batch_url_inspection` is a shortcut, not the main path, because it inspects one by one and can time out. If you use it, send at most 10 URLs, and when it times out, inspect those URLs one at a time instead of retrying the batch. Google allows 2,000 inspections a day per property.
 - **URL Inspection shows Google's last crawl,** not the live page. Print `last_crawl_time` next to every result. Markup added after that date won't show yet.
 
 If a call fails, keep going. Mark that part **unknown**, say which call failed and why, and never fill the gap with a guess.
@@ -87,7 +87,7 @@ Run this once per page from step 3:
  "inspection_url": "https://example.com/pricing", "language_code": "en"}
 ```
 
-Optional shortcut for up to 3 pages at once. It can time out, so fall back to the call above when it does:
+Optional shortcut for up to 10 pages at once. It can time out, so fall back to the call above when it does:
 
 ```json
 {"platform": "google-search-console", "action": "batch_url_inspection",

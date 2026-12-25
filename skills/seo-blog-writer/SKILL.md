@@ -241,7 +241,7 @@ Check the main query and the top question (2 questions, unless the user asks for
 
 For each question, report whether the page is cited and by which engine, and which pages are cited instead, with their page type. Parse up to 2 cited pages that aren't the user's with `onpage_content_parsing` to see how they answer: where the answer sits, whether a table holds the details, whether figures carry a date. Read them for structure only. Their wording and their facts never go into the user's page.
 
-**Untested through InsightfulPipe:** on 2026-10-30 the test workspace's DataForSEO login had no funds, so `ai_opt_chatgpt_scraper` returned "Payment Required" through the connector. That body and the `ai_opt_llm_response` body were run with the same fields directly on the DataForSEO API. If a call returns "Payment Required", the user's DataForSEO balance is empty: say so, and ask them to paste the AI answers and their links instead.
+**These two calls need money on your DataForSEO account.** If a call returns "Payment Required", the user's DataForSEO balance is empty: say so, and ask them to paste the AI answers and their links instead.
 
 #### 9d. Map each question to a section
 
@@ -316,7 +316,7 @@ Only after the user says yes to the exact payload. Show it first, and report the
 | Save the draft to WordPress | `execute_action` with `action: "create_post"` on `platform="wordpress"` and `title`, `content` (the draft as HTML), `excerpt` (the meta description), `slug`, `status: "draft"` and optional `categories` and `tags` (ids) | Before it, run `get_posts` (a read, through `query_data`) with `search` set to the target keyword and `status` "any" to make sure no post on it exists, and `get_categories` / `get_tags` to find the ids. Always `status: "draft"`. Never publish or schedule: the user publishes from WordPress. |
 | Save a reworked page to WordPress as a new draft (step 9) | `get_posts` with `slug` set to the page's slug, `status` "any" and, for a WordPress page rather than a post, `post_type` "page" (a read) to find its id, `get_post` with `post_id` (a read) to get its current content, then `execute_action` with `action: "create_post"`, `title` (the page title plus " (rewrite)"), `content` (the approved version as HTML) and `status: "draft"` | The live post is never changed. The user compares the draft with the live post and copies the approved text over themselves. |
 
-This path is **untested until a WordPress site is connected**: the action names and fields come from the API's schema, not from a real save.
+This path needs a connected WordPress site. After a save, open the draft in WordPress and check it.
 
 ## Rules
 

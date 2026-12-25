@@ -193,7 +193,7 @@ The API can't see these, so they always go on the sign-off list. The first four 
 
 1. **The conversion event fires once per conversion, with value and currency for purchases.** Complete one real test conversion, then check Events Manager > Test events.
 2. **Conversions API is on and deduplicated.** Events Manager > the dataset > Overview shows browser and server events; matching events share an `event_id`.
-3. **Event match quality** for the main event, in Events Manager > Overview. Below about 6 out of 10, send more customer fields (email, phone) with server events. `meta-pixel-capi-health-check` goes deeper, if installed.
+3. **Event match quality** for the main event, in Events Manager > Overview. Below about 6 out of 10, send more customer fields (email, phone) with server events. `conversion-tracking-auditor` goes deeper, if installed.
 4. **The pixel is on every page and PageView fires,** including the landing page. Browse the site with the Meta Pixel Helper browser extension, or watch Events Manager > Test events. Call G only shows when the pixel last fired, not on which pages.
 5. **The landing page works on a phone.** Open the ad's link: the main call to action shows without scrolling, no pop-up covers the content, links and images aren't broken, and the form or checkout submits once.
 6. **The ad looks right on a phone.** Open the preview from call L. Check the image crop, the text cut-off, a video's cover frame (thumbnail) and that no third-party logos appear.
@@ -218,7 +218,7 @@ This is the mode 1 report. Mode 2 has its own, at the end of its section.
 4. **Sign-off list:** the confirm items, as tick boxes.
 5. **Unknowns:** what couldn't be checked, which call failed and what it returned.
 6. **After launch:** day 1: the ads leave review and spend; any delivery error. Days 2 to 3: results are being recorded (for conversion goals, in Events Manager and in Ads Manager); spend paces near budget. Day 7: first read of cost per result against target, and whether the ad set left learning. Avoid big edits in the first 7 days; they restart learning.
-7. **Go deeper,** if installed: campaign structure (`facebook-ads-campaign-structure`), audiences (`facebook-ads-audience-builder`), the landing page (`ad-landing-page-match-scorer`), pixel and Conversions API (`meta-pixel-capi-health-check`), several platforms at once (`campaign-launch-preflight`). Otherwise describe the next step in plain words.
+7. **Go deeper,** if installed: campaign structure (`facebook-ads-campaign-structure`), audiences (`facebook-ads-audience-builder`), the landing page (`ad-landing-page-match-scorer`), pixel and Conversions API (`conversion-tracking-auditor`), several platforms at once (`campaign-launch-preflight`). Otherwise describe the next step in plain words.
 
 ## Mode 2: not spending or not delivering
 

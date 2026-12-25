@@ -61,10 +61,10 @@ Hey Claude, I just added the "site-migration-monitor" skill. Organic traffic fel
 ## What it can change for you
 
 With your yes on the exact change, it can:
-- resubmit your sitemap to Bing
+- resubmit your sitemap to Google or Bing
 - ask Bing to crawl your new pages
 
-It never changes redirects, robots.txt or your site; the redirect file is yours to install. Search Console has no sitemap submit through the MCP, so it tells you when to resubmit there yourself.
+It never changes redirects, robots.txt or your site; the redirect file is yours to install. It can't request indexing in Google, so it tells you which pages to request yourself.
 
 ## Tips
 

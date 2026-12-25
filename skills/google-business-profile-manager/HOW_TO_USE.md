@@ -49,8 +49,9 @@ With your yes on the exact change, it can:
 - publish an offer, event or update post
 - edit the text of a live post
 - add a logo, cover or other photo from a link you give it
+- change opening hours and holiday hours
 
-Hours, holiday hours and other profile details can't be edited through the connection. The skill drafts the exact change, and you enter it in Google Business Profile.
+Other profile details, such as phone, website and categories, can't be edited through the connection. The skill drafts the exact change, and you enter it in Google Business Profile.
 
 ## Tips
 

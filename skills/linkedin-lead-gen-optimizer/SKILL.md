@@ -29,7 +29,7 @@ Every call goes through `query_data` with `platform="linkedin-ads"`, `workspace_
 - **Ask for `pivotValues` in `fields`,** or you can't tell which campaign, ad or audience a row belongs to.
 - **Money comes back as a long decimal string** (`"12.340000000000001"`). Parse it and round to cents.
 - **Lead metrics:** `oneClickLeadFormOpens` (form opened), `oneClickLeads` (form sent) and `validWorkEmailLeads` (leads whose email is not on a free or personal domain). All three work on the `CAMPAIGN` and `CREATIVE` pivots and on the demographic pivots.
-- **Demographic pivots are approximate.** LinkedIn drops values under 3 events, keeps the top values only, and lags 12 to 24 hours. One member can count in several job functions. Never add demographic rows up to a campaign total.
+- **Demographic pivots are approximate.** LinkedIn drops values under 3 events, keeps the top values only, and lags 24 to 48 hours. One member can count in several job functions. Never add demographic rows up to a campaign total.
 - **Rate limits.** When a call returns `rate_limit_exceeded`, wait `retry_after` seconds and try again. Run the pivots one after another, not in parallel.
 
 **First call: find what delivered.** Run `get_campaigns` and pass every campaign id it returns, as strings, to one call. Paused and archived campaigns are fine to include; campaigns with no delivery return no row.

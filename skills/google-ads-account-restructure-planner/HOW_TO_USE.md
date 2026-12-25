@@ -34,7 +34,7 @@ Hey Claude, I just added the "google-ads-account-restructure-planner" skill. Her
 
 ## What it can change for you
 
-With your yes on each exact step, it can rebuild ad groups and copy their best ad (both created paused), add keywords, carry negatives and sitelinks, and on the cutover day switch the new ad groups on, pause the old campaigns and set the new budget and bid strategy. It never removes anything, so every move can be undone. Removing a negative and attaching a shared list are done in Google Ads.
+With your yes on each exact step, it can rebuild ad groups and copy their best ad (both created paused), add keywords, carry negatives and sitelinks, and on the cutover day switch the new ad groups on, pause the old campaigns and set the new budget and bid strategy. It removes nothing except a blocking negative you approve, so every move can be undone. Removing is off until an owner, admin or operator switches it on; you can also remove that negative in Google Ads. Attaching a shared list is done in Google Ads.
 
 ## Tips
 

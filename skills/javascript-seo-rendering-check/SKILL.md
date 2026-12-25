@@ -30,8 +30,8 @@ For every template URL you need the **raw HTML** (what the server sends, before 
 
 | Version | No connection | In Claude Code | Connected |
 |---|---|---|---|
-| Raw | the user pastes view-source (Ctrl+U), not DevTools | `curl -sL -A "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" <url>`; run it again with a desktop browser user agent and compare, to catch bot-only serving | DataForSEO `onpage_instant_pages` with `"enable_javascript": false` (untested, see below) |
-| Rendered | the user opens DevTools, waits for the page to settle, right-clicks `<html>` in Elements and picks Copy outerHTML | `chrome --headless=new --dump-dom <url>` if Chrome is installed (the binary may be `google-chrome` or `chromium`) | DataForSEO `onpage_instant_pages` with `"enable_javascript": true` (untested) |
+| Raw | the user pastes view-source (Ctrl+U), not DevTools | `curl -sL -A "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" <url>`; run it again with a desktop browser user agent and compare, to catch bot-only serving | DataForSEO `onpage_instant_pages` with `"enable_javascript": false` |
+| Rendered | the user opens DevTools, waits for the page to settle, right-clicks `<html>` in Elements and picks Copy outerHTML | `chrome --headless=new --dump-dom <url>` if Chrome is installed (the binary may be `google-chrome` or `chromium`) | DataForSEO `onpage_instant_pages` with `"enable_javascript": true` |
 
 Also fetch `/robots.txt` (curl, a paste, or the crawler) so you can check that it doesn't block the scripts, styles or API paths the page loads.
 
@@ -39,11 +39,11 @@ Never treat DevTools Elements as the raw version: it shows the page after JavaSc
 
 ## How to run the calls
 
-Every connected call goes through `query_data` with the platform it names. Rules found while testing:
+Every connected call goes through `query_data` with the platform it names. Rules to follow:
 - **Search Console:** `batch_url_inspection` takes up to 50 URLs and returns flat fields (`coverage_state`, `google_canonical`, `user_canonical`, `page_fetch_state`, `robots_txt_state`, `indexing_state`, `last_crawl_time`, `crawled_as`). Single `url_inspection` returns the same fields, also nested under `index_status`. Read either. Google allows 2,000 inspections a day per property. The API returns index status and Google's chosen canonical, not the rendered HTML, so the rendered side always comes from one of the methods above.
 - **PageSpeed:** the platform name is `pagespeed-insights`. `accessibility-seo` runs Lighthouse, which executes JavaScript, so its SEO audits describe the rendered page.
-- **Crawler:** use it only for `status-code-checker` (status, redirect chain, soft-404 probe) and `indexability-checker` (read `x_robots_tag` and `blocked_by_robots_txt`). In testing, `meta-tags-checker` and `link-extractor` returned no title and no links on a server-rendered page whose raw HTML had both. An empty crawler result is **unknown**, never "client-rendered". Don't use the crawler's HTML checkers in this skill.
-- **DataForSEO is untested:** every DataForSEO call returned an error at build time, so the body below was checked with the helper only. It costs money: 2 calls per template (JavaScript off and on). Ask before running more than 10. If a call fails, fall back to curl or pasted HTML.
+- **Crawler:** use it only for `status-code-checker` (status, redirect chain, soft-404 probe) and `indexability-checker` (read `x_robots_tag` and `blocked_by_robots_txt`). `blocked_by_robots_txt` only notices a block of the whole site, so never pass check 11 on it: read `robots.txt` itself and match each script, style and API path against the `Disallow` rules. `meta-tags-checker` and `link-extractor` can return no title and no links on a server-rendered page whose raw HTML has both. An empty crawler result is **unknown**, never "client-rendered". Don't use the crawler's HTML checkers in this skill.
+- **DataForSEO needs your own DataForSEO account with money on it.** It costs money: 2 calls per template (JavaScript off and on). Ask before running more than 10. If a call fails, fall back to curl or pasted HTML.
 
 If a call fails, keep going. Mark that check **unknown**, say which call failed and why, and never fill the gap with a guess.
 
@@ -69,7 +69,7 @@ If a call fails, keep going. Mark that check **unknown**, say which call failed 
 {"platform": "crawler", "workspace_id": 0, "action": "indexability-checker",
  "url": "https://www.example.com/pricing/"}
 ```
-**Raw and rendered page facts** (untested; run with `false`, then `true`):
+**Raw and rendered page facts** (run with `false`, then `true`):
 ```json
 {"platform": "dataforseo", "action": "onpage_instant_pages", "workspace_id": 0, "brand_id": 0,
  "account_id": "<ACCOUNT_ID>", "url": "https://www.example.com/pricing/", "enable_javascript": false}

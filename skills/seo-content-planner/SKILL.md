@@ -46,7 +46,7 @@ Every call goes through `query_data` with the `platform` named and the `action` 
 - **`ctr` comes back as a percent**, and `row_limit` goes up to 25,000. Say so if a pull hits its limit.
 - **Fold URL variants** before anything else: strip `#...` and `?...` from page URLs and add the rows up.
 - **`labs_domain_intersection` returns volume, difficulty and intent** for every keyword, so gap keywords need no extra overview call.
-- **`batch_url_inspection` is slow and rate-limited.** Send 4 URLs per call and at most 12 URLs per run, after every other call. In testing, the call after the 12th inspection was refused with a rate limit that blocked every InsightfulPipe call for about 40 minutes.
+- **`batch_url_inspection` is slow and rate-limited.** Send 4 URLs per call and at most 12 URLs per run, after every other call. It inspects one page after another, so a long list can time out.
 - Send `location_code` or `location_name` to DataForSEO, never both. The same goes for `language_code` and `language_name`.
 - **GA4 `landingPage` is a path** (`/blog/post`), not a full URL. Join it to Search Console pages by path, and leave out `(not set)`.
 - **Bing `get_query_stats` takes no dates.** It returns one row per query per week for about the last six months, with `Date` as `/Date(<milliseconds>)/`. Add up `Impressions` and `Clicks` for the weeks inside your window.

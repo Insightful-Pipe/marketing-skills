@@ -235,7 +235,7 @@ Only on a connected WordPress site, and only after the user says yes to the exac
 | Find each page | `get_posts` with `slug` set to the last part of the URL path, through `query_data` with `platform="wordpress"`. If nothing comes back, `get_pages` with the same `slug`. | Take the `id` only from a result whose `link` equals the page URL. If nothing matches, stop and ask. |
 | Apply the change to the test pages, roll it out to the control pages after a win, or revert after a loss | `update_post` with `post_id`, or `update_page` with `page_id`, plus only the fields that change (`title`, `content` or `meta`) | Many themes use the post title as the H1 too, and an SEO plugin may set the title tag separately. Check which one the test changes. A meta description or SEO title can change only when the plugin exposes it in `meta` on that post; otherwise give the text to paste in the CMS. Keep the old values in the report so a revert is exact. |
 
-On any other CMS, give the user the before and after text to paste. Never change a slug or URL. Search Console has no write actions.
+On any other CMS, give the user the before and after text to paste. Never change a slug or URL. Search Console's only writes are for sitemaps: it can't change a page or request indexing.
 
 ## Rules
 

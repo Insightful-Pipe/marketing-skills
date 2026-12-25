@@ -27,7 +27,7 @@ Every call goes through `query_data` with `platform="linkedin-ads"`, `workspace_
 - **Ask for `dateRange` and `pivotValues` in `fields`.** They are not returned otherwise, and without them you can't tell which month or which campaign a row belongs to.
 - **Reach needs a short range.** `approximateMemberReach` came back on 1- and 2-month ranges and was silently dropped on a 10-month range. Ask for it one month at a time. It is never returned on a `MEMBER_` pivot.
 - **Money comes back as a long decimal string** (`"12.499999999999998"`). Parse it and round to cents.
-- **Demographic pivots are approximate.** LinkedIn drops values under 3 events, keeps only the top 100 values per creative per day, and lags 12–24 hours. One member can count in several job functions. Never add demographic rows up to an account total, and never compare a demographic sum with campaign totals.
+- **Demographic pivots are approximate.** LinkedIn drops values under 3 events, keeps only the top 100 values per creative per day, and lags 24 to 48 hours. One member can count in several job functions. Never add demographic rows up to an account total, and never compare a demographic sum with campaign totals.
 - **Rate limits.** When a call returns `rate_limit_exceeded`, wait `retry_after` seconds and try again. Don't fire the pivots in parallel.
 
 **First call: find the campaigns that spent.** Run `get_campaigns` (section 1) and pass every campaign id it returns, as strings, to one `get_analytics` call. Paused and archived campaigns are fine to include; campaigns with no delivery simply return no row.

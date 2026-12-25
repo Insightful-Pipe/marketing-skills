@@ -8,7 +8,7 @@ Hey Claude, I just added the "javascript-seo-rendering-check" skill. Check wheth
 - **One to three key facts per template** that must be findable: a price, a product name, the topic of the article.
 - **How often each template changes,** and which pages are meant to stay out of search. The rendering fix depends on both.
 - **Nothing to connect.** In Claude Code the skill fetches the raw HTML itself and, if Chrome is installed, the rendered page. Elsewhere, paste the page source (view-source) and the rendered HTML (DevTools, Copy outerHTML).
-- **Optional: the InsightfulPipe MCP** with Search Console, PageSpeed, the crawler and DataForSEO (the DataForSEO path was untested at build time), to add Google's index status, Lighthouse SEO audits and soft-404 probes.
+- **Optional: the InsightfulPipe MCP** with Search Console, PageSpeed, the crawler and DataForSEO (which needs your own DataForSEO account with money on it), to add Google's index status, Lighthouse SEO audits and soft-404 probes.
 
 ## Example requests
 

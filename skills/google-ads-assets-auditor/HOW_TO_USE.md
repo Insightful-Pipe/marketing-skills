@@ -24,7 +24,7 @@ Hey Claude, I just added the "google-ads-assets-auditor" skill. Here's my assets
 
 ## What you get
 
-1. **A grid** of every Search and Performance Max campaign against every asset type, showing whether each campaign has its own assets, inherits the account's, or has none, with override traps marked (a small campaign set hiding a bigger account set).
+1. **A grid** of every Search and Performance Max campaign against every asset type, showing whether each campaign has its own assets, inherits the account's, or has none, with override traps marked (a small campaign set of callouts hiding a bigger account set).
 2. **A ranked fix list:** broken now (disapproved, dead links), out of date, override traps, gaps, weak assets, Google-generated assets, and opportunities.
 3. **Results for every asset,** compared only with assets of the same type.
 4. **A link check** of every sitelink URL: status, redirects and where it lands.
@@ -32,10 +32,10 @@ Hey Claude, I just added the "google-ads-assets-auditor" skill. Here's my assets
 
 ## What it can change for you
 
-With your yes on the exact change, it can add sitelinks, callouts, structured snippets, a call asset, a price asset or a lead form. Removing or editing an existing asset, adding promotions or images, and switching off Google-generated assets are done in Google Ads; the report tells you where.
+With your yes on the exact change, it can add sitelinks, callouts, structured snippets, a call asset, a price asset or a lead form. It can also edit a sitelink, pause or resume a link, upload an image to your asset library, and remove a link once removing is switched on. Adding promotions, attaching images to Search campaigns and switching off Google-generated assets are done in Google Ads; the report tells you where.
 
 ## Tips
 
 - Run it at the start of every season, and after any change to your website's pages.
 - Fix the broken items first: a disapproved asset or a dead sitelink costs you today.
-- If a campaign has a few sitelinks of its own, check the grid before adding account-level ones: the campaign's own set wins.
+- If a campaign has a few callouts of its own, check the grid before adding account-level ones: the campaign's own set wins.

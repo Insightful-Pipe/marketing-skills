@@ -179,7 +179,7 @@ LIMIT 50
 SELECT recommendation.type, recommendation.campaign FROM recommendation
 ```
 
-- **Recent changes.** Many budget or bid changes in 14 days on Smart Bidding campaigns keeps them in learning. No changes in 14 days on an account with problems means nobody is managing it. Report both cases.
+- **Recent changes.** Many budget or bid changes in 14 days on Smart Bidding campaigns makes results hard to judge, because each change needs time to settle. No changes in 14 days on an account with problems means nobody is managing it. Report both cases.
 - **Google's recommendations and optimization score.** List the open recommendation types, with a count for each. Treat them as information only, because many of them raise spend. Never present optimization score as a performance grade.
 
 ## Scoring

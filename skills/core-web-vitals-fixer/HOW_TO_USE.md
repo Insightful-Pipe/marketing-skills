@@ -43,4 +43,4 @@ Nothing in your accounts. If your site's code is open in Claude Code, it can dra
 - Run it after every release that touches the layout, fonts or scripts, and weekly as a monitor.
 - Real-user numbers cover the last 28 days, so a fix shows up in them gradually. The lab numbers move at once.
 - Low-traffic pages have no real-user data of their own. The report then shows the whole site's numbers and labels them.
-- The bounce and ad-conversion check runs 10 minutes after the speed tests start, or as a follow-up request, so a run stays under the API's rate limit.
+- The bounce and ad-conversion check can also run as a follow-up request. If the API asks for a pause, the skill tells you how long.

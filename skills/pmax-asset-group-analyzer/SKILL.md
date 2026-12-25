@@ -190,7 +190,7 @@ FROM user_list WHERE user_list.membership_status = 'OPEN'
 
 | Check | Warn when |
 |---|---|
-| Search themes | a group has none. Google's Help page allowed 25 per group when this skill was written |
+| Search themes | a group has none. Google allows up to 50 per group |
 | Theme approval | any `approval_status` other than APPROVED |
 | Brand in themes | a theme contains a brand term while a brand Search campaign runs |
 | Audience signal | a group has no audience signal |
@@ -344,7 +344,7 @@ Also run the conversion action query from section 1 and the audience and user li
 | R7 | Geography | the Search campaign's positive locations. A region or city needs a follow-up step, because the create action takes country codes only. Report it as **follow-up needed**, not a fail |
 
 **What goes in the draft:**
-- **Search themes:** the offer's search terms with more than 0 conversions in the window (fractional counts from data-driven attribution count), combined across ad groups. Drop brand terms and competitor names, merge near-duplicates, and keep up to 25.
+- **Search themes:** the offer's search terms with more than 0 conversions in the window (fractional counts from data-driven attribution count), combined across ad groups. Drop brand terms and competitor names, merge near-duplicates, and keep up to 50.
 - **Text:** headlines and descriptions from the offer's enabled responsive search ads, unchanged. Long headlines may join phrases from those ads. Never add a claim, number or offer the account doesn't already make. If no headline is 15 characters or fewer, propose one built from a converting search term and mark it new.
 - **Images:** pass the usable images from R5 by their `full_size.url` (`marketing_image_urls`, `square_image_urls`, `portrait_image_urls`, `logo_image_url`). The API doesn't say which image is a logo, so ask the user to confirm the logo before creation.
 - **Final URL:** the offer's landing page with the most conversions, without tracking parameters.

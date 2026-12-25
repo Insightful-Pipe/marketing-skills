@@ -5,7 +5,7 @@ Hey Claude, I just added the "seo-blog-writer" skill. Find the best blog post op
 ## What you need
 
 - **The InsightfulPipe MCP connected to Claude, with Google Search Console and DataForSEO added.** The skill pulls the data itself; you don't need to export anything.
-- **WordPress (optional),** if you want the draft saved there as a draft. This step is untested until a WordPress site is connected.
+- **WordPress (optional),** if you want the draft saved there as a draft. This step needs a connected WordPress site.
 - **A web fetch tool in your client (recommended),** so the skill can read your sitemap's URLs. It costs no DataForSEO call. Without one, the skill matches against the pages in your Search Console data and marks each opportunity unconfirmed.
 - **Your brand terms,** if they aren't obvious from your site name.
 - **Nothing connected?** Paste a keyword and the results you see for a new post, or paste a page, your questions and the AI answers you see (with their links) for a rework.

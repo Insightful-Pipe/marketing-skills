@@ -216,7 +216,7 @@ Check each field name in the platform's current docs before the build; APIs rena
 5. **Build plan** (build or pilot only): the eight parts of step 6.
 6. **Tag Manager drafts:** the payloads below, each marked "not run" until the user says yes.
 7. **Unknowns:** what couldn't be read, and why.
-8. **Go deeper:** `gtm-container-auditor` audits the whole web container before you build on it; `conversion-tracking-auditor` checks each ad conversion has a working tag; `privacy-first-targeting-strategist` plans first-party audiences and consent around the build; `conversion-reconciliation` lines up platform, GA4 and store numbers in detail; `meta-pixel-capi-health-check` reads Meta's match quality and deduplication after launch. Point to a skill only if the user has it installed; otherwise describe the next step in plain words.
+8. **Go deeper:** `gtm-container-auditor` audits the whole web container before you build on it; `conversion-tracking-auditor` checks each ad conversion has a working tag; `privacy-first-targeting-strategist` plans first-party audiences and consent around the build; `conversion-reconciliation` lines up platform, GA4 and store numbers in detail. Point to a skill only if the user has it installed; otherwise describe the next step in plain words.
 
 ## Fixes this skill can run
 

@@ -34,7 +34,7 @@ Hey Claude, I just added the "orchestrator" skill. I build the same ads report e
 2. **A live snapshot** of the last 30 days against the 30 before: GA4 sessions and key events by channel, Search Console clicks, and spend and results on Google Ads, Meta and LinkedIn Ads, whichever are connected.
 3. **The diagnosis:** what you asked for, and what the numbers say is actually in the way.
 4. **A layer check** from measurement up to optimisation, each graded with one line of evidence.
-5. **A plan of three to five skills,** each with why it comes at that point, what it produces, what it needs from the step before, what it needs connected, and a rough effort. Skills still in the release queue are marked "coming soon", with the live option for now.
+5. **A plan of three to five skills,** each with why it comes at that point, what it produces, what it needs from the step before, what it needs connected, and a rough effort.
 6. **A quick win** when there is one, **a schedule** for the work that repeats, and **what to connect first**.
 
 For a plain question, you get the answer first, the numbers and the calls behind them, and the one skill that goes deeper.

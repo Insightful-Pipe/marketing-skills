@@ -26,7 +26,7 @@ The before-the-move and after-the-move modes need the InsightfulPipe MCP connect
 
 1. Call `query_contexts` with `request="accounts"` for `google-search-console`. Note `workspace_id`, `brand_id` and `site_url`. If several properties are listed, ask which site. For a domain move, you need the old domain's property; add the new one too if it exists. Do the same for `google-analytics` (note `property_id`), `bing-webmaster` and `dataforseo` if they are connected. The crawler needs only `workspace_id`.
 2. Call `query_contexts` with `request="actions_details"` for each action you will use, and follow the body shapes it returns:
-   - `google-search-console`: `search_analytics`, `sitemaps_list`, `batch_url_inspection`
+   - `google-search-console`: `search_analytics`, `sitemaps_list`, `batch_url_inspection` (and `submit_sitemap` only if the user wants a fix run)
    - `crawler`: `status-code-checker`, `robots-txt-checker`, `indexability-checker`, `meta-tags-checker`, `canonical-checker`; for the launch check also `headings-checker`, `structured-data-checker`, `link-extractor`, `content-quality-checker`
    - `google-analytics`: `get_report`
    - `bing-webmaster`: `get_feeds`, `get_crawl_issues`, `get_url_info`; for the launch check and map builder also `get_sites` and `get_link_counts` (and `get_url_submission_quota`, `submit_sitemap`, `submit_url_batch` only if the user wants a fix run)
@@ -200,7 +200,7 @@ Fail when the rules for `*` or Googlebot disallow `/` or any path the targets li
 ```
 
 - **Live sitemap:** count its URLs, the moved URLs still in it, and the priority set's targets missing from it. Warn when a moved URL is still listed, unless it sits in a separate old-URL sitemap kept on purpose. Warn when a target is missing.
-- **Has Google re-read it?** Compare `lastDownloaded` with M. Before day 7, a sitemap not yet re-read is **not yet**, not a fault. From day 7, warn and tell the user to resubmit it in Search Console. The MCP has no Search Console sitemap submit.
+- **Has Google re-read it?** Compare `lastDownloaded` with M. Before day 7, a sitemap not yet re-read is **not yet**, not a fault. From day 7, warn and offer the Search Console resubmit below. If the connection is Read-only, tell the user to resubmit it in Search Console.
 - **Bing:** the same test on `LastCrawled`. Whenever Bing hasn't crawled the sitemap since M, offer the Bing resubmit below; it only counts as a warn from day 7.
 - If no old-URL sitemap was kept, suggest one for the first few weeks: it makes Google re-crawl the redirects sooner. This is a tip, not a fault.
 
@@ -349,7 +349,7 @@ No old site means no baseline and no redirects. Check these, marking each **veri
 {"platform": "bing-webmaster", "action": "get_sites", "workspace_id": "<workspace_id>", "brand_id": "<brand_id>"}
 ```
 
-The MCP can't add a site to Search Console or Bing, or submit a sitemap to Search Console: tell the user where to do it. A Bing sitemap submit can run after they confirm (see "Fixes this skill can run").
+The MCP can't add a site to Search Console or Bing: tell the user where to do it. A sitemap submit to either one can run after they confirm (see "Fixes this skill can run").
 
 ## Step 2d: build the redirect map
 
@@ -439,10 +439,11 @@ Only after the user says yes to the exact change. Show the full payload first, a
 
 | Fix | Action | Notes |
 |---|---|---|
+| Resubmit the sitemap to Google | `submit_sitemap` on `google-search-console` with `site_url` and `feedpath` | Offer it when Google hasn't re-read the sitemap since M. Needs a Read & Write connection. |
 | Resubmit the sitemap to Bing | `submit_sitemap` with `site_url` and `feed_url` | Offer it when Bing hasn't crawled the sitemap since M. Use the sitemap URL that `get_feeds` or robots.txt lists. |
 | Ask Bing to crawl the new pages | `submit_url_batch` with `site_url` and `url_list` | Only targets that passed area 3, inside the daily quota from `get_url_submission_quota`. Never submit the old URLs. |
 
-The MCP has no Search Console write for sitemaps or indexing. Tell the user to resubmit the sitemap and request indexing for the top targets in Search Console. Redirects, canonicals and robots.txt are changed on the site itself, by the user or their developer.
+The MCP can't request indexing in Google. Tell the user to do that for the top targets in Search Console, and to resubmit the sitemap there if the connection is Read-only. Redirects, canonicals and robots.txt are changed on the site itself, by the user or their developer.
 
 ## Rules
 

@@ -57,5 +57,5 @@ Hey Claude, I just added the "bid-strategy-auditor" skill. We run a 3-day sale n
 ## Tips
 
 - Run it again on the re-check date it gives you. Changes made inside a settling window are judged too early.
-- Make bid changes in one batch, not one a day. Every edit can restart learning.
+- Make bid changes in one batch, not one a day. Google says budget and target edits don't restart learning, but each change needs a conversion cycle or two before you can judge it.
 - Writes need a Read & Write connection, and an owner, admin or operator can switch them off.

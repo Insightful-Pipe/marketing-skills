@@ -253,7 +253,7 @@ Ratings: 85+ healthy, 65 to 84 needs work, under 65 critical.
    | Audience overlap | `audience-overlap-analyzer` |
    | Creative fatigue | `ad-creative-fatigue-detector` |
    | Budget split | `facebook-ads-budget-allocator` |
-   | Pixel and Conversions API | `meta-pixel-capi-health-check` |
+   | Pixel and Conversions API | `conversion-tracking-auditor` |
    | Performance trends | `meta-ads-performance-analyzer` |
    | Before the next launch | `facebook-ads-launch-checklist` |
 

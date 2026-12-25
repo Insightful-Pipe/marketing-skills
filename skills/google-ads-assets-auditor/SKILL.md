@@ -5,14 +5,14 @@ description: Audits every Google Ads asset or extension by campaign, from siteli
 
 # Google Ads Extensions and Assets Auditor
 
-Assets (Google's new name for extensions) decide how much room an ad takes up and how many reasons it gives to click. They are also the part of an account nobody looks at after launch: promotions run past their date, sitelinks point at pages that moved, a campaign gets two sitelinks of its own and quietly stops showing the eight good ones set at account level. This skill reads every asset, every level and every campaign, and shows exactly what each campaign serves, what each asset earns, and what is broken today.
+Assets (Google's new name for extensions) decide how much room an ad takes up and how many reasons it gives to click. They are also the part of an account nobody looks at after launch: promotions run past their date, sitelinks point at pages that moved, a campaign gets two callouts of its own and quietly stops showing the eight good ones set at account level. This skill reads every asset, every level and every campaign, and shows exactly what each campaign serves, what each asset earns, and what is broken today.
 
 ## Before you start
 
 **With the InsightfulPipe MCP connected (best):**
 
 1. Call `query_contexts` with `request="accounts"` and `platform="google-ads"`. Note `workspace_id`, `brand_id` and the `account_id` (customer id). If there are several accounts, ask which one. Never audit a manager account directly; pick a client account under it.
-2. Call `query_contexts` with `request="actions_details"` and `platform="google-ads"` for `gaql`, and with `platform="crawler"` for `status-code-checker` and `meta-tags-checker`. Follow the body shapes they return.
+2. Call `query_contexts` with `request="actions_details"` and `platform="google-ads"` for `gaql`, with `platform="crawler"` for `status-code-checker` and `meta-tags-checker`, and for each fix action you will offer. Follow the body shapes they return.
 
 **With no connection:** ask the user to download the assets report from Google Ads (**Campaigns > Assets**, table view, last 30 days, with the columns Asset, Asset type, Level, Campaign, Ad group, Status, Status reason, Source, Final URL, Impressions, Clicks, Conversions and Cost) and paste it or upload the CSV. Every check below then runs on the export, except the live link check: ask the user to open the sitelink URLs that the report lists, or mark the link check **not run**.
 
@@ -132,7 +132,7 @@ One row per campaign from step 1, one column per asset type. Each cell says wher
 
 After the label, put the cell's verdict from the coverage rules below, for example `C 2 (warn)`.
 
-**The level rule.** For the same asset type, the more specific level wins: ad group assets replace campaign assets, and campaign assets replace account assets. So a campaign with even one sitelink of its own stops showing every account-level sitelink. Flag an **override trap** when a campaign (or an ad group) has fewer than 4 usable sitelinks or callouts of its own while the level above it has more, for example 2 campaign sitelinks hiding 8 account sitelinks. A trap replaces the gap verdict for that cell in the fix list, so it is counted once.
+**The level rule.** Sitelinks from the account, campaign and ad group can serve together. Callouts and structured snippets work differently: the more specific level wins, so ad group ones replace campaign ones, and campaign ones replace account ones. Flag an **override trap** when a campaign (or an ad group) has fewer than 4 usable callouts of its own while the level above it has more, for example 2 campaign callouts hiding 8 account callouts. A trap replaces the gap verdict for that cell in the fix list, so it is counted once.
 
 **Coverage rules** (count only usable assets: enabled, not disapproved, and not past an end date):
 
@@ -242,7 +242,7 @@ A number, price, rating, guarantee, date or offer with none of these sources is 
 Rank fixes in this order, and within each group by the 30-day spend of the campaigns affected:
 1. **Broken now:** disapproved assets and dead links on campaigns that spent.
 2. **Wrong now:** ended or out-of-date promotions, past years, wrong prices.
-3. **Override traps:** campaign sets that hide a bigger account set.
+3. **Override traps:** campaign callouts or snippets that hide a bigger account set.
 4. **Gaps** on the campaigns with the most spend (sitelinks, callouts, snippet, call, location, image).
 5. **Weak assets** to replace with versions built from the strong ones, including sitelinks that open the ad's own page.
 6. **Google-generated assets** to keep or switch off.
@@ -271,14 +271,14 @@ Sitelinks, callouts and structured snippets can be added at any level: `level="A
 
 | Fix | Action | Notes |
 |---|---|---|
-| Add sitelinks | `add_sitelinks` with the level and at least 2 `sitelinks` (`link_text` up to 25, `final_url`, and `description1` and `description2` up to 35, both or neither) | Adding fewer than 4 to a campaign or ad group that inherits a bigger set creates an override trap, so add a full set or add at the level it inherits from. Only URLs that passed the link check. |
+| Add sitelinks | `add_sitelinks` with the level and at least 2 `sitelinks` (`link_text` up to 25, `final_url`, and `description1` and `description2` up to 35, both or neither) | They serve beside the sitelinks at the levels above. Only URLs that passed the link check. |
 | Add callouts | `add_callout_asset` with the level and at least 2 `callout_texts` of up to 25 | Each must be true and sourced. Account-level callouts never reach a campaign with callouts of its own. |
 | Add a structured snippet | `add_structured_snippet_asset` with the level, a `header` from Google's list (for example `Service catalog`, `Types`, `Brands`) and 3 to 10 `values` of up to 25 | Values must be things the campaign really sells. |
 | Add a call asset | `add_call_asset` with `phone_number` and `phone_country` (and `conversion_action_id` to count calls) | Account level. Never take a number from anywhere but the user or an existing call asset. |
 | Add a price asset | `add_price_asset` with `price_type`, `language_code` and 3 to 8 `offerings` (`header` and `description` up to 25, `final_url`, `price`, `currency_code`, `unit`) | Account level. Only with prices from the page or the user. |
 | Add a lead form | `add_lead_form_asset` with `campaign_id`, `business_name`, `headline`, `description`, `privacy_policy_url`, `fields`, `call_to_action_type` and `call_to_action_description` | Only for a lead business, with the user's privacy policy URL. |
 
-Removing, pausing or editing an asset (a new URL means a new asset plus removing the old one), ending a promotion, adding a promotion or image asset, and switching off Google-generated assets aren't actions in the MCP. For those, the report says exactly where to do it in Google Ads (**Campaigns > Assets**, select the asset, then remove or edit). Bids, budgets and ads are out of scope.
+`update_sitelink` edits a sitelink's text, descriptions or final URL. `pause_asset_links` and `resume_asset_links` pause or resume a link. `remove_asset_links` removes one, and it is off until an owner, admin or operator switches it on. `upload_image_asset` adds an image to the account's asset library. Attaching that image to a Search campaign, adding or ending a promotion, and switching off Google-generated assets are done in Google Ads. For those, the report says exactly where (**Campaigns > Assets**). Bids, budgets and ads are out of scope.
 
 ## Go deeper
 

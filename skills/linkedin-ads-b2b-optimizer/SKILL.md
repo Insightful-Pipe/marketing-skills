@@ -30,7 +30,7 @@ Every call goes through `query_data` with `platform="linkedin-ads"`, `workspace_
 - **`get_analytics` and `get_demographic_analytics` need a `campaigns` list** of campaign ids as strings, even for the whole account.
 - **Ask for `pivotValues` in `fields`** (and `dateRange` for `DAILY` or `MONTHLY`), or the rows won't say what they belong to.
 - **Money comes back as a long decimal string** (`"12.340000000000001"`). Parse it and round to cents.
-- **Demographic rows are estimates.** LinkedIn drops values under 3 events, keeps the top values only, and reports with a 12–24 hour lag. One member can sit in several job functions, and the rows' costs can add up to more than the campaign spent. Compare rows with each other; never add them up to a total.
+- **Demographic rows are estimates.** LinkedIn drops values under 3 events, keeps the top values only, and reports with a 24 to 48 hour lag. One member can sit in several job functions, and the rows' costs can add up to more than the campaign spent. Compare rows with each other; never add them up to a total.
 - **Rows with 0 clicks often come back with a cost of 0.** Read a row's cost only when it has 3 or more clicks.
 - **Job titles, job functions and industries come back as ids** (`urn:li:title:123`, `urn:li:function:10`, `urn:li:industry:4`). No action turns them into names. Show the id with a name only when the user or the campaign's targeting screen gives it, and never guess one. Seniority and company size are fixed lists (below).
 - **Rate limits.** When a call returns `rate_limit_exceeded`, wait `retry_after` seconds and try again. Run the pivots one after another.

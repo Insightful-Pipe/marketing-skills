@@ -314,7 +314,7 @@ Google's status alone misses this. A campaign moved to a CPA target a week earli
 
 - **Settling** means one of these happened in the last 14 days: a bid change (Q8), a net budget change of more than 20%, or Google reports a `LEARNING_*` status.
 - **Re-check date** = the last such change + 14 days, + 7 more for a campaign with a late share of 20% or more.
-- **Churn:** **fail** when a campaign had bid changes in 2 or more edit rounds in 14 days; **warn** when it had 3 or more edit rounds (bid and budget) in 30 days; otherwise **pass**. Count rounds, not events (Q8). Every round can restart learning.
+- **Churn:** **fail** when a campaign had bid changes in 2 or more edit rounds in 14 days; **warn** when it had 3 or more edit rounds (bid and budget) in 30 days; otherwise **pass**. Count rounds, not events (Q8). Every round resets the clock for judging the result. Google says budget and target edits don't restart learning, but results still need one to two conversion cycles to settle.
 - **Google's status (Q1).** `LIMITED_BY_BUDGET`: budget is the limit. `LIMITED_BY_CPC_BID_CEILING`: the max CPC limit holds it back. Show the limit (`target_spend.cpc_bid_ceiling_micros` on Maximize clicks, `target_impression_share.cpc_bid_ceiling_micros` on Target impression share) against the 30-day average CPC and the impression share lost to rank from Q2. Raising it is a bid change, so it waits for any settling window. Only when Q1 returns no limit value, ask the user to check it in Google Ads. `LIMITED_BY_INVENTORY`: few eligible searches, so bidding changes won't add much. `MISCONFIGURED_*`: the strategy can't run as set (often a missing conversion action); fix that first.
 - **Learning that never ends.** A learning status for 2 weeks or more with no changes in the window usually means too little volume. Point to data fit and pooling.
 - **Before and after a switch.** For a strategy switch in the change history, compare CPA and conversions in the weeks after the switch with the 4 weeks before it, from Q4, but only once its settling window has ended. Until then report "not compared yet" with the date. For a switch older than the change history, ask the user for the date.
@@ -377,7 +377,7 @@ Add notes for: more than 50% of impression share lost to rank, a CPC-limit or in
 - **A CPA target on thin volume.** CPA swings and misses. Drop the target and keep Maximize conversions until the volume is there, or pool campaigns if the pool reaches the line.
 - **A ROAS target that misses for weeks.** Check value readiness first: flat or missing values make any ROAS target guesswork. If values are real, lower the target in a 20% step or move to Maximize conversion value without a target.
 - **CPA creeping up on Maximize conversions without a target.** If the campaign has 30+ conversions a month, set a CPA target close to the current CPA, so the bidder has a ceiling.
-- **Stuck in learning.** Usually too many edits or too little volume. Freeze, then consolidate or pool.
+- **Stuck in learning.** Usually a new or changed strategy or goal, or too little volume. Freeze, then consolidate or pool.
 - **On target but losing impression share.** If the loss is to budget, the bidding is fine and the budget is the question. If it's to rank and the campaign beats its target, loosen the target in a small step.
 
 ## Mode A: value-based and profit bidding setup

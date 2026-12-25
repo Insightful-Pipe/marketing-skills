@@ -176,7 +176,7 @@ Not graded when no catalog ad spent. When the product breakdown returns no rows 
    | Campaign and ad set structure | `facebook-ads-campaign-structure` |
    | Which creatives win | `meta-ads-creative-ranker` |
    | Ecommerce plan across channels | `ecommerce-ads-playbook` |
-   | Pixel and Conversions API tracking | `meta-pixel-capi-health-check` (if installed) |
+   | Pixel and Conversions API tracking | `conversion-tracking-auditor` (if installed) |
 
 ## Fixes this skill can run
 

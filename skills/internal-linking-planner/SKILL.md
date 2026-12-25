@@ -9,7 +9,7 @@ A link plan built from the site's own search data. Every suggested link names th
 
 ## Before you start
 
-You need the InsightfulPipe MCP connected with Google Search Console for the site. The Web Crawler server is free and does the link reading. DataForSEO is an optional paid fallback. WordPress is optional and only needed to add links for you.
+You need the InsightfulPipe MCP connected with Google Search Console for the site. The Web Crawler server does the link reading, within your plan's monthly allowance. DataForSEO is an optional paid fallback. WordPress is optional and only needed to add links for you.
 
 1. Call `query_contexts` with `request="accounts"` and `platform="google-search-console"`. Note `workspace_id`, `brand_id` and the `site_url`. If there are several properties, ask which one. Then do the same for `crawler`, `dataforseo` and `wordpress` to see what else is connected.
 2. Call `query_contexts` with `request="actions_details"` for each action below on its platform, and follow the body shapes it returns:
@@ -57,7 +57,7 @@ If a call fails, keep going. Mark that area **unknown**, say which call failed a
 
 ## Step 2: status-check before you use a URL
 
-Run `status-code-checker` (free) on every page with 10 or more impressions, before you pick targets:
+Run `status-code-checker` (no DataForSEO cost) on every page with 10 or more impressions, before you pick targets:
 
 ```json
 {"platform": "crawler", "workspace_id": 0, "action": "status-code-checker", "url": "https://example.com/page"}
@@ -79,7 +79,7 @@ Rank the donors by clicks: a page that already earns clicks passes more value an
 
 ## Step 4: read the links on each donor
 
-**First choice, free:** the crawler.
+**First choice, no DataForSEO cost:** the crawler.
 
 ```json
 {"platform": "crawler", "workspace_id": 0, "action": "link-analysis-checker", "url": "https://example.com/donor"}

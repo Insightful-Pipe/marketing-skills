@@ -141,7 +141,7 @@ More than one rule can fire: the first sets step 1 and the others follow in orde
 
 ## The skill catalogue
 
-Route only to skills in this list. **Live** skills are on the site today. **Soon** skills are built and waiting in the release queue, one released a day; call them "coming soon" and give the live option for now when there is one. Status as of 2026-10-09; a soon skill may be live by the time you read this, so check its page before saying it isn't.
+Route only to skills in this list. Every skill in it is **Live** on the site today. Status as of 2026-12-25.
 
 Each skill's page is `https://insightfulpipe.com/marketing-claude-skills/<key>`. If the user has the skill installed, tell them to run it; if not, link the page.
 
@@ -149,38 +149,38 @@ Each skill's page is `https://insightfulpipe.com/marketing-claude-skills/<key>`.
 | Skill | Status | Use when |
 |---|---|---|
 | `measurement/conversion-tracking-auditor` | Live | conversions missing, doubled or disagreeing across Google Ads, GA4 and GTM |
-| `measurement/ga4-property-audit` | Soon | GA4 set-up, key events, filters and data quality |
-| `measurement/gtm-container-auditor` | Soon | tags, triggers and consent in GTM |
-| `measurement/utm-auditor` | Soon | unassigned or messy channel data |
-| `measurement/measurement-plan-builder` | Soon | deciding what to track before tracking it |
+| `measurement/ga4-property-audit` | Live | GA4 set-up, key events, filters and data quality |
+| `measurement/gtm-container-auditor` | Live | tags, triggers and consent in GTM |
+| `measurement/utm-auditor` | Live | unassigned or messy channel data |
+| `measurement/measurement-plan-builder` | Live | deciding what to track before tracking it |
 | `measurement/attribution-model-auditor` | Live | whether the attribution set-up can be trusted |
 | `marketing/cross-channel-attribution-analyst` | Live | which channels really drive results |
-| `cross-platform/conversion-reconciliation` | Soon | ad platform, GA4 and store numbers don't match |
+| `cross-platform/conversion-reconciliation` | Live | ad platform, GA4 and store numbers don't match |
 | `measurement/incrementality-test-designer` | Live | proving a channel adds sales it wouldn't get anyway |
 | `measurement/ab-test-designer` | Live | designing or reading an A/B test |
 | `measurement/ltv-cac-ratio-optimizer` | Live | what a customer is worth against what one costs |
-| `measurement/marketing-forecast` | Soon | projecting next month or quarter |
+| `measurement/marketing-forecast` | Live | projecting next month or quarter |
 
 **Reporting and monitoring**
 | Skill | Status | Use when |
 |---|---|---|
-| `cross-platform/marketing-performance-report` | Soon | one report across every channel |
-| `cross-platform/blended-roas-report` | Soon | blended ROAS and CAC across platforms |
-| `cross-platform/marketing-dashboard-builder` | Soon | a standing dashboard |
-| `cross-platform/kpi-alerts-digest` | Soon | a daily digest with alerts |
-| `cross-platform/performance-drop-investigator` | Soon | something fell and nobody knows why |
-| `cross-platform/agency-client-health` | Soon | an agency checking many client accounts |
-| `measurement/ga4-weekly-report` | Soon | a weekly GA4 summary |
-| `measurement/ga4-channel-performance` | Soon | channel and referral performance |
-| `measurement/ga4-landing-page-analyst` | Soon | which landing pages win or leak |
-| `measurement/ga4-audience-retention` | Soon | audiences, cohorts and returning users |
-| `measurement/ga4-ecommerce-funnel` | Soon | product view to purchase |
+| `cross-platform/marketing-performance-report` | Live | one report across every channel |
+| `cross-platform/blended-roas-report` | Live | blended ROAS and CAC across platforms |
+| `cross-platform/marketing-dashboard-builder` | Live | a standing dashboard |
+| `cross-platform/kpi-alerts-digest` | Live | a daily digest with alerts |
+| `cross-platform/performance-drop-investigator` | Live | something fell and nobody knows why |
+| `cross-platform/agency-client-health` | Live | an agency checking many client accounts |
+| `measurement/ga4-weekly-report` | Live | a weekly GA4 summary |
+| `measurement/ga4-channel-performance` | Live | channel and referral performance |
+| `measurement/ga4-landing-page-analyst` | Live | which landing pages win or leak |
+| `measurement/ga4-audience-retention` | Live | audiences, cohorts and returning users |
+| `measurement/ga4-ecommerce-funnel` | Live | product view to purchase |
 | `marketing/funnel-dropoff-diagnostician` | Live | where people drop out of the funnel |
 | `google-ads/google-ads-weekly-brief` | Live | a weekly Google Ads update |
 | `google-ads/month-end-report-generator` | Live | a monthly Google Ads report |
 | `facebook-ads/facebook-ads-monthly-report` | Live | a monthly Meta report |
-| `seo/seo-performance-report` | Soon | an organic search report |
-| `local/local-business-marketing-report` | Soon | a report for a local business |
+| `seo/seo-performance-report` | Live | an organic search report |
+| `local/local-business-marketing-report` | Live | a report for a local business |
 
 **Google Ads and Microsoft Ads**
 | Skill | Status | Use when |
@@ -190,30 +190,30 @@ Each skill's page is `https://insightfulpipe.com/marketing-claude-skills/<key>`.
 | `google-ads/negative-keyword-implementer` | Live | adding negatives |
 | `google-ads/keyword-performance-analyzer` | Live | keyword-level winners and losers |
 | `google-ads/quality-score-fixer` | Live | low Quality Score |
-| `google-ads/impression-share-analyst` | Soon | lost impression share and auction pressure |
+| `google-ads/impression-share-analyst` | Live | lost impression share and auction pressure |
 | `google-ads/bid-strategy-auditor` | Live | whether the bid strategy fits |
 | `google-ads/budget-allocation-optimizer` | Live | moving budget between campaigns |
 | `google-ads/spend-pacing-monitor` | Live | on track for the monthly budget? |
 | `google-ads/geo-performance-optimizer` | Live | locations, devices and hours |
 | `google-ads/ad-copy-performance-ranker` | Live | which headlines and descriptions win |
-| `google-ads/rsa-ad-copy-writer` | Soon | writing new search ads |
+| `google-ads/rsa-ad-copy-writer` | Live | writing new search ads |
 | `google-ads/pmax-asset-group-analyzer` | Live | Performance Max asset groups |
-| `google-ads/display-video-demand-gen-auditor` | Soon | Display, YouTube and Demand Gen |
-| `google-ads/google-ads-audience-analyzer` | Soon | audience segments in Google Ads |
+| `google-ads/display-video-demand-gen-auditor` | Live | Display, YouTube and Demand Gen |
+| `google-ads/google-ads-audience-analyzer` | Live | audience segments in Google Ads |
 | `google-ads/shopping-feed-optimizer` | Live | Shopping feed titles and attributes |
-| `google-ads/google-ads-campaign-builder` | Soon | building a new campaign |
+| `google-ads/google-ads-campaign-builder` | Live | building a new campaign |
 | `google-ads/scaling-roadmap-builder` | Live | a plan to grow spend safely |
-| `microsoft-ads/microsoft-ads-account-audit` | Soon | a Microsoft Ads health check |
-| `microsoft-ads/microsoft-ads-optimizer` | Soon | improving Microsoft Ads |
-| `chatgpt-ads/chatgpt-ads-analyzer` | Soon | ChatGPT Ads performance |
-| `chatgpt-ads/chatgpt-ads-campaign-builder` | Soon | building ChatGPT Ads campaigns |
+| `microsoft-ads/microsoft-ads-account-audit` | Live | a Microsoft Ads health check |
+| `microsoft-ads/microsoft-ads-optimizer` | Live | improving Microsoft Ads |
+| `chatgpt-ads/chatgpt-ads-analyzer` | Live | ChatGPT Ads performance |
+| `chatgpt-ads/chatgpt-ads-campaign-builder` | Live | building ChatGPT Ads campaigns |
 
 **Meta, LinkedIn, TikTok and other paid social**
 | Skill | Status | Use when |
 |---|---|---|
 | `facebook-ads/facebook-ads-account-auditor` | Live | the full Meta health check |
 | `meta-ads/meta-ads-performance-analyzer` | Live | Meta results by placement, audience and creative |
-| `meta-ads/meta-advantage-plus-auditor` | Soon | Advantage+ and catalog campaigns |
+| `meta-ads/meta-advantage-plus-auditor` | Live | Advantage+ and catalog campaigns |
 | `facebook-ads/facebook-ads-campaign-structure` | Live | how campaigns and ad sets should be laid out |
 | `facebook-ads/facebook-ads-audience-builder` | Live | custom audiences and lookalikes |
 | `facebook-ads/facebook-ads-budget-allocator` | Live | moving Meta budget |
@@ -221,25 +221,25 @@ Each skill's page is `https://insightfulpipe.com/marketing-claude-skills/<key>`.
 | `facebook-ads/facebook-ads-launch-checklist` | Live | before a Meta launch |
 | `facebook-ads/facebook-ads-scaling-roadmap` | Live | scaling Meta spend |
 | `social-media-ads/meta-ads-creative-ranker` | Live | which Meta ads win and why |
-| `meta-ads/meta-ad-copy-writer` | Soon | writing Meta ad copy |
+| `meta-ads/meta-ad-copy-writer` | Live | writing Meta ad copy |
 | `linkedin-ads/linkedin-ads-auditor` | Live | the full LinkedIn Ads health check |
 | `linkedin-ads/linkedin-ads-b2b-optimizer` | Live | improving B2B results on LinkedIn |
-| `linkedin-ads/linkedin-lead-gen-optimizer` | Soon | LinkedIn lead forms |
-| `linkedin-ads/linkedin-abm-reporting` | Soon | account-based reporting and pipeline |
-| `linkedin-ads/linkedin-ads-campaign-builder` | Soon | building LinkedIn campaigns |
+| `linkedin-ads/linkedin-lead-gen-optimizer` | Live | LinkedIn lead forms |
+| `linkedin-ads/linkedin-abm-reporting` | Live | account-based reporting and pipeline |
+| `linkedin-ads/linkedin-ads-campaign-builder` | Live | building LinkedIn campaigns |
 | `tiktok-ads/tiktok-ads-analyzer` | Live | TikTok Ads performance |
-| `tiktok-ads/tiktok-ads-campaign-builder` | Soon | building TikTok campaigns |
-| `social-media-ads/pinterest-ads-manager` | Soon | Pinterest Ads |
-| `social-media-ads/snapchat-ads-manager` | Soon | Snapchat Ads |
-| `social-media-ads/x-ads-manager` | Soon | X Ads |
+| `tiktok-ads/tiktok-ads-campaign-builder` | Live | building TikTok campaigns |
+| `social-media-ads/pinterest-ads-manager` | Live | Pinterest Ads |
+| `social-media-ads/snapchat-ads-manager` | Live | Snapchat Ads |
+| `social-media-ads/x-ads-manager` | Live | X Ads |
 
 **Across ad platforms**
 | Skill | Status | Use when |
 |---|---|---|
 | `cross-platform/cross-platform-budget-allocator` | Live | splitting budget between platforms |
 | `audience/audience-overlap-analyzer` | Live | audiences competing with each other |
-| `cross-platform/campaign-launch-preflight` | Soon | checking a launch across platforms |
-| `cross-platform/paid-organic-overlap` | Soon | paying for clicks you already win organically |
+| `cross-platform/campaign-launch-preflight` | Live | checking a launch across platforms |
+| `cross-platform/paid-organic-overlap` | Live | paying for clicks you already win organically |
 | `marketing/retargeting-sequence-designer` | Live | a retargeting sequence |
 | `strategy/privacy-first-targeting-strategist` | Live | targeting with less tracking signal |
 | `playbooks/ecommerce-ads-playbook` | Live | the full ecommerce ads plan |
@@ -252,7 +252,7 @@ Each skill's page is `https://insightfulpipe.com/marketing-claude-skills/<key>`.
 | `creative/ad-creative-brief-generator` | Live | a brief for designers or an agency |
 | `creative/video-ad-script-writer` | Live | video ad scripts |
 | `social-media-ads/ugc-brief-generator` | Live | briefs for UGC creators |
-| `marketing/competitor-ad-research` | Soon | what competitors are running |
+| `marketing/competitor-ad-research` | Live | what competitors are running |
 
 **SEO and AI search**
 | Skill | Status | Use when |
@@ -261,20 +261,20 @@ Each skill's page is `https://insightfulpipe.com/marketing-claude-skills/<key>`.
 | `seo/keyword-research-clustering` | Live | finding and grouping keywords |
 | `seo/striking-distance-optimizer` | Live | queries ranking just off page one |
 | `seo/content-brief-writer` | Live | a brief for one target keyword |
-| `seo/content-decay-refresh` | Soon | pages losing traffic |
-| `seo/keyword-cannibalization-fixer` | Soon | several pages fighting for one query |
-| `seo/internal-linking-planner` | Soon | internal links |
+| `seo/content-decay-refresh` | Live | pages losing traffic |
+| `seo/keyword-cannibalization-fixer` | Live | several pages fighting for one query |
+| `seo/internal-linking-planner` | Live | internal links |
 | `seo/schema-markup-generator` | Live | structured data |
 | `seo/ai-search-visibility` | Live | showing up in AI answers |
-| `seo/competitor-keyword-gap` | Soon | keywords competitors win and you don't |
-| `seo/rank-tracker` | Soon | rankings and SERP features over time |
-| `seo/indexing-monitor` | Soon | pages not indexed, sitemap problems |
-| `seo/core-web-vitals-fixer` | Soon | page speed |
-| `seo/backlink-auditor` | Soon | links and outreach |
-| `seo/bing-seo-analyst` | Soon | Bing search |
-| `seo/seo-content-planner` | Soon | an SEO content plan |
-| `seo/seo-blog-writer` | Soon | writing an SEO post |
-| `seo/site-migration-monitor` | Soon | a redesign or domain move |
+| `seo/competitor-keyword-gap` | Live | keywords competitors win and you don't |
+| `seo/rank-tracker` | Live | rankings and SERP features over time |
+| `seo/indexing-monitor` | Live | pages not indexed, sitemap problems |
+| `seo/core-web-vitals-fixer` | Live | page speed |
+| `seo/backlink-auditor` | Live | links and outreach |
+| `seo/bing-seo-analyst` | Live | Bing search |
+| `seo/seo-content-planner` | Live | an SEO content plan |
+| `seo/seo-blog-writer` | Live | writing an SEO post |
+| `seo/site-migration-monitor` | Live | a redesign or domain move |
 | `marketing/programmatic-seo` | Live | pages at scale from a template |
 
 **Pages and conversion**
@@ -292,48 +292,48 @@ Each skill's page is `https://insightfulpipe.com/marketing-claude-skills/<key>`.
 |---|---|---|
 | `marketing/copywriting` | Live | any marketing copy |
 | `marketing/social-content` | Live | organic social posts |
-| `marketing/content-calendar-scheduler` | Soon | a content calendar, scheduled |
-| `marketing/content-performance-analyst` | Soon | which content works |
-| `marketing/case-study-writer` | Soon | a customer story |
-| `social-media/content-repurposer` | Soon | one piece into many formats |
-| `social-media/facebook-page-analyst` | Soon | a Facebook page |
-| `social-media/tiktok-organic-analyst` | Soon | organic TikTok |
-| `social-media/youtube-channel-analyst` | Soon | a YouTube channel |
-| `social-media/youtube-seo-optimizer` | Soon | YouTube titles, descriptions and tags |
-| `social-media/pinterest-organic-manager` | Soon | organic Pinterest |
-| `social-media/influencer-campaign-manager` | Soon | an influencer campaign |
+| `marketing/content-calendar-scheduler` | Live | a content calendar, scheduled |
+| `marketing/content-performance-analyst` | Live | which content works |
+| `marketing/case-study-writer` | Live | a customer story |
+| `social-media/content-repurposer` | Live | one piece into many formats |
+| `social-media/facebook-page-analyst` | Live | a Facebook page |
+| `social-media/tiktok-organic-analyst` | Live | organic TikTok |
+| `social-media/youtube-channel-analyst` | Live | a YouTube channel |
+| `social-media/youtube-seo-optimizer` | Live | YouTube titles, descriptions and tags |
+| `social-media/pinterest-organic-manager` | Live | organic Pinterest |
+| `social-media/influencer-campaign-manager` | Live | an influencer campaign |
 | `marketing/email-sequence-builder` | Live | a welcome, nurture or launch sequence |
 | `marketing/newsletter` | Live | a recurring newsletter |
-| `marketing/email-campaign-analyst` | Soon | email campaign results |
-| `marketing/klaviyo-flow-auditor` | Soon | Klaviyo flows |
+| `marketing/email-campaign-analyst` | Live | email campaign results |
+| `marketing/klaviyo-flow-auditor` | Live | Klaviyo flows |
 
 **Local**
 | Skill | Status | Use when |
 |---|---|---|
-| `local/google-business-profile-manager` | Soon | the Business Profile |
-| `local/reviews-and-comments-responder` | Soon | replying to reviews and comments |
+| `local/google-business-profile-manager` | Live | the Business Profile |
+| `local/reviews-and-comments-responder` | Live | replying to reviews and comments |
 
 **Strategy and foundation**
 | Skill | Status | Use when |
 |---|---|---|
 | `marketing/usp-extractor` | Live | why someone should choose you |
-| `strategy/brand-positioning-builder` | Soon | a full positioning statement |
+| `strategy/brand-positioning-builder` | Live | a full positioning statement |
 | `marketing/brand-voice` | Live | how the brand should sound |
-| `marketing/buyer-persona-builder` | Soon | who the buyer is |
-| `strategy/market-research` | Soon | the market and its trends |
+| `marketing/buyer-persona-builder` | Live | who the buyer is |
+| `strategy/market-research` | Live | the market and its trends |
 | `marketing/competitor-swot-analyzer` | Live | competitive position |
-| `marketing/competitor-website-teardown` | Soon | a competitor's site, page by page |
+| `marketing/competitor-website-teardown` | Live | a competitor's site, page by page |
 | `marketing/marketing-psychology` | Live | persuasion principles for a page or ad |
-| `strategy/marketing-plan-builder` | Soon | a full marketing plan |
+| `strategy/marketing-plan-builder` | Live | a full marketing plan |
 | `strategy/launch-strategy` | Live | a launch |
 | `strategy/pricing-strategy` | Live | pricing and packaging |
 | `strategy/free-tool-strategy` | Live | a free tool or lead magnet |
 | `strategy/referral-program` | Live | referral or affiliate programs |
-| `strategy/holiday-campaign-planner` | Soon | a seasonal campaign |
-| `marketing/b2b-lead-enrichment` | Soon | enriching and scoring B2B leads |
-| `playbooks/b2b-lead-gen-audit` | Soon | the whole B2B lead engine |
-| `playbooks/app-growth-audit` | Soon | an app's growth |
-| `playbooks/vertical-growth-audit` | Soon | growth checks for one industry |
+| `strategy/holiday-campaign-planner` | Live | a seasonal campaign |
+| `marketing/b2b-lead-enrichment` | Live | enriching and scoring B2B leads |
+| `playbooks/b2b-lead-gen-audit` | Live | the whole B2B lead engine |
+| `playbooks/app-growth-audit` | Live | an app's growth |
+| `playbooks/vertical-growth-audit` | Live | growth checks for one industry |
 
 **Older names.** These skills were folded into another skill, and their old pages redirect there. When the user names one, route to the second column.
 
@@ -356,7 +356,7 @@ Use these as starting shapes, then let the layer check reorder them.
 - **More leads.** No traffic: the platform audit or `keyword-research-clustering`. Traffic but no leads: `landing-page-auditor` and `funnel-dropoff-diagnostician`, then `form-cro` or `signup-flow-cro`. No reason to give an email: `usp-extractor`, then `free-tool-strategy`. Once a page converts, test changes with `ab-test-designer`. Then scale with the channel that already works, or with `programmatic-seo` after keyword research.
 - **Customers don't come back.** `email-sequence-builder` for onboarding and win-back emails → `newsletter`; `onboarding-cro` when people sign up but never get started.
 - **No idea which gap is biggest,** or everything exists and needs tuning: `funnel-dropoff-diagnostician` first, then the skill for the step where most people drop out.
-- **Launching.** `launch-strategy` → `usp-extractor` for this launch → `copywriting` → `email-sequence-builder` for the launch emails → `campaign-launch-preflight` (soon) or `facebook-ads-launch-checklist` → a report skill a week after launch.
+- **Launching.** `launch-strategy` → `usp-extractor` for this launch → `copywriting` → `email-sequence-builder` for the launch emails → `campaign-launch-preflight` or `facebook-ads-launch-checklist` → a report skill a week after launch.
 - **Content isn't working.** No traffic: `seo-audit`, `striking-distance-optimizer`. Traffic but no engagement: `brand-voice`, `copywriting`. Engagement but no conversions: `landing-page-auditor`, `email-sequence-builder`.
 
 ## Dependencies worth naming
@@ -373,7 +373,7 @@ Use these as starting shapes, then let the layer check reorder them.
 |---|---|---|
 | "Write me an ad" | no clear reason to choose them | `usp-extractor`, then the copy skill |
 | "My page doesn't convert" | the wrong traffic, or the conversion isn't counted | measurement checks, then `ad-landing-page-match-scorer` |
-| "We need more content" | the existing content underperforms | `content-performance-analyst` (soon) or `seo-audit` |
+| "We need more content" | the existing content underperforms | `content-performance-analyst` or `seo-audit` |
 | "Fix my ads" | the landing page or the tracking | measurement, then `ad-landing-page-match-scorer` |
 | "We need a rebrand" | the positioning isn't clear | `usp-extractor` |
 | "Spend more on what works" | "what works" is measured wrong | `conversion-tracking-auditor` first |
@@ -386,16 +386,16 @@ Pick the tasks the user repeats and map each one to a skill and a cadence. Each 
 
 | Task | Cadence | Skill |
 |---|---|---|
-| Alerts when a number moves | daily | `cross-platform/kpi-alerts-digest` (soon) |
+| Alerts when a number moves | daily | `cross-platform/kpi-alerts-digest` |
 | Ad spend against budget | daily or twice a week | `google-ads/spend-pacing-monitor` |
-| Weekly update for the team or a client | weekly | `google-ads/google-ads-weekly-brief`; `measurement/ga4-weekly-report` (soon) |
+| Weekly update for the team or a client | weekly | `google-ads/google-ads-weekly-brief`; `measurement/ga4-weekly-report` |
 | Ads wearing out | weekly | `creative/ad-creative-fatigue-detector` |
-| Rankings and indexing | weekly | `seo/rank-tracker`, `seo/indexing-monitor` (soon) |
-| Organic search report | monthly | `seo/seo-performance-report` (soon) |
-| Monthly report | monthly | `cross-platform/marketing-performance-report` (soon); `google-ads/month-end-report-generator` and `facebook-ads/facebook-ads-monthly-report` today |
+| Rankings and indexing | weekly | `seo/rank-tracker`, `seo/indexing-monitor` |
+| Organic search report | monthly | `seo/seo-performance-report` |
+| Monthly report | monthly | `cross-platform/marketing-performance-report`; `google-ads/month-end-report-generator` and `facebook-ads/facebook-ads-monthly-report` today |
 | Search-term clean-up | every two weeks | `google-ads/search-term-gold-miner`, then `negative-keyword-implementer` |
-| Content calendar and posting | weekly | `marketing/content-calendar-scheduler` (soon) |
-| Review replies | daily | `local/reviews-and-comments-responder` (soon) |
+| Content calendar and posting | weekly | `marketing/content-calendar-scheduler` |
+| Review replies | daily | `local/reviews-and-comments-responder` |
 
 To run one on a schedule, use whatever can start Claude with a saved prompt on a timer, for example scheduled tasks in Claude Code. The prompt is the skill name plus the account and the window. Recommend automating only tasks whose source is connected and that have something to watch: no pacing alerts for an account that isn't spending. List the rest under "not now" with the reason, or under "connect first".
 
@@ -406,7 +406,7 @@ To run one on a schedule, use whatever can start Claude with a saved prompt on a
 3. **Snapshot** (mode B): a table with one row per source: the key number now, before, and the change, plus the call it came from.
 4. **Diagnosis:** what was asked, what the data says is actually in the way, in two or three sentences.
 5. **Layer check:** layers 0 to 5, each graded with one line of evidence.
-6. **The plan:** three to five steps. Each step gives the skill key, Live or Soon, why it comes at this point, what it produces, what it needs from the step before, what it needs connected, and a rough effort (minutes, an hour, a few hours).
+6. **The plan:** three to five steps. Each step gives the skill key, why it comes at this point, what it produces, what it needs from the step before, what it needs connected, and a rough effort (minutes, an hour, a few hours).
 7. **Quick win:** the one step that gives the fastest useful result, when it differs from step 1.
 8. **Put on a schedule** (when asked, or when the plan has a repeating step): the automation rows that apply.
 9. **Connect first:** sources a step needs that aren't connected.
@@ -427,7 +427,6 @@ If the InsightfulPipe MCP isn't connected, there's no data to answer anything, s
 ## Rules
 
 - **Route only to the catalogue.** Never invent a skill name. If nothing fits, say so and describe the next step in plain words.
-- **Mark coming-soon skills every time,** and give the live option for now when there is one.
 - **Don't route to a skill whose source isn't connected** without saying it needs connecting first.
 - **Evidence or nothing.** Every number traces to a call in this run. A failed call is "unknown".
 - **One business per plan.** Ask before mixing accounts that may belong to different businesses.
