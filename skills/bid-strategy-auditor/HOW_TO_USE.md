@@ -52,7 +52,7 @@ Hey Claude, I just added the "bid-strategy-auditor" skill. We run a 3-day sale n
 4. **Ranked recommendations,** each with a success check and a rollback rule.
 5. **The exact changes as payloads.** It runs target edits, strategy switches, portfolio changes and conversion values only after you say yes.
 6. **Value-based and profit bidding setup:** a value for each lead type from your close rates and deal sizes, or margin bands from your item costs, with break-even ROAS, a starting target, proposed conversion value rules and a table of how value would shift between campaigns before anything changes.
-7. **Data exclusions and seasonality adjustments:** the days tracking broke, found from your own daily trend (weekday-aware, so quiet weekends don't count), and a seasonality adjustment sized from your past sales. The connector can't write these, so you get the exact settings to enter in Google Ads.
+7. **Data exclusions and seasonality adjustments:** the days tracking broke, found from your own daily trend (weekday-aware, so quiet weekends don't count), and a seasonality adjustment sized from your past sales. You get the exact settings to enter in Google Ads.
 
 ## Tips
 

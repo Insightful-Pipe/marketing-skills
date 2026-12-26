@@ -5,7 +5,7 @@ Hey Claude, I just added the "internal-linking-planner" skill. Plan the internal
 ## What you need
 
 - **The InsightfulPipe MCP connected to Claude, with Google Search Console added** for your site. The skill pulls the data itself; you don't need to export anything.
-- **The Web Crawler server** to read the links on your pages. It comes with every paid plan, with a monthly allowance.
+- **The Web Crawler server** to read the links on your pages. It comes with every plan.
 - **DataForSEO (optional),** used only if your site blocks the crawler. It reads up to 10 pages and bills your DataForSEO account.
 - **WordPress (optional),** if you want the skill to add the links for you.
 

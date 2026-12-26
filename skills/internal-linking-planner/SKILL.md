@@ -9,7 +9,7 @@ A link plan built from the site's own search data. Every suggested link names th
 
 ## Before you start
 
-You need the InsightfulPipe MCP connected with Google Search Console for the site. The Web Crawler server does the link reading, within your plan's monthly allowance. DataForSEO is an optional paid fallback. WordPress is optional and only needed to add links for you.
+You need the InsightfulPipe MCP connected with Google Search Console for the site. The Web Crawler server comes with every plan and does the link reading, within the monthly allowance. DataForSEO is an optional paid fallback. WordPress is optional and only needed to add links for you.
 
 1. Call `query_contexts` with `request="accounts"` and `platform="google-search-console"`. Note `workspace_id`, `brand_id` and the `site_url`. If there are several properties, ask which one. Then do the same for `crawler`, `dataforseo` and `wordpress` to see what else is connected.
 2. Call `query_contexts` with `request="actions_details"` for each action below on its platform, and follow the body shapes it returns:

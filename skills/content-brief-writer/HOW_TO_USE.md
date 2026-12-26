@@ -40,5 +40,5 @@ Nothing. It only reads, and it never publishes or edits a page.
 ## Tips
 
 - Give it the exact phrase people search, not a topic. Run it once per keyword.
-- It uses about 10 DataForSEO calls per brief (5 in the sample; about 10 on a day the crawler is down) and tries the crawler first (it counts toward your plan's monthly allowance); blocked pages, forum threads and videos are never sent to the paid parser.
+- It uses up to about 10 DataForSEO calls per brief (5 in the sample) and tries the crawler first, which comes with every plan; blocked pages, forum threads and videos are never sent to the paid parser.
 - Re-run it before a refresh: the top 10 changes, and so does the brief.
