@@ -24,7 +24,7 @@ A request can combine modes: a plan whose drafts go through the pre-publish chec
 
 You need the InsightfulPipe MCP connected with at least one social account that has a posting history: a Facebook Page, Instagram, TikTok, a LinkedIn Page, Threads or X. Without one, use the fallback at the end.
 
-1. Call `query_contexts` with `request="accounts"` for `facebook-pages`, `instagram-profile`, `tiktok-pages`, `linkedin-pages`, `threads` and `x-organic`. Note `workspace_id`, each row's own `brand_id`, and the `page_id`, `account_id` or `org_id`. Accounts of one business can sit under different brands, so always use the brand id from the row. Ask which business to plan for and read only its accounts. In an agency workspace, never read or name another business's page.
+1. Call `query_contexts` with `request="accounts"` for `facebook-pages`, `instagram-profile`, `instagram`, `tiktok-pages`, `linkedin-pages`, `threads` and `x-organic`. Note `workspace_id`, each row's own `brand_id`, and the `page_id`, `account_id` or `org_id`. Accounts of one business can sit under different brands, so always use the brand id from the row. Ask which business to plan for and read only its accounts. In an agency workspace, never read or name another business's page.
 2. Call `query_contexts` with `request="actions_details"` for each read in "The calls" below, and follow the body shapes it returns, with the exceptions listed under "How to run the queries".
 3. Ask the user, and use the defaults when they don't know:
    - **Goal.** Reach (default), engagement, or clicks to a website. It decides how posts are scored.
@@ -96,7 +96,7 @@ Facebook post type, from `status_type` and the link: `added_video` with `/reel/`
 ```json
 {"platform": "instagram-profile", "action": "get_media_insights", "workspace_id": "<WORKSPACE_ID>", "brand_id": "<BRAND_ID>", "account_id": "<INSTAGRAM_USER_ID>", "media_id": "<MEDIA_ID>", "metric": "views,reach,likes,comments,saved,shares,total_interactions"}
 ```
-Page through `get_media` with `after` from `meta.paging.cursors.after` until the posts are older than the window. Instagram format: `media_product_type` `REELS` is a **Reel**, `media_type` `CAROUSEL_ALBUM` is a **Carousel**, `IMAGE` is a **Photo**, other `VIDEO` is a **Video**. Saves and shares are the strongest signals Instagram gives: report them next to views.
+An Instagram account connected through Facebook comes back under `instagram`: use that platform value, and in `get_profile`, ask for `id` instead of `user_id` and leave out `account_type`. The other bodies stay the same. One username under both is the same profile: read it once. Page through `get_media` with `after` from `meta.paging.cursors.after` until the posts are older than the window. Instagram format: `media_product_type` `REELS` is a **Reel**, `media_type` `CAROUSEL_ALBUM` is a **Carousel**, `IMAGE` is a **Photo**, other `VIDEO` is a **Video**. Saves and shares are the strongest signals Instagram gives: report them next to views.
 
 **Threads**
 ```json

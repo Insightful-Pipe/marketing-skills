@@ -5,7 +5,7 @@ Hey Claude, I just added the "reviews-and-comments-responder" skill. Find every 
 ## What you need
 
 - **Nothing, to start.** Paste reviews, comments or mentions and the skill ranks them and drafts the replies.
-- **Better: the InsightfulPipe MCP connected to Claude,** with any of these added: Google Business Profile, a Facebook Page, an Instagram business account, a Meta ad account, a TikTok Ads account, X, YouTube or a LinkedIn Page. Then the skill reads reviews, comments and mentions itself, so there's nothing to export. TikTok ad comments are the exception: you paste those in (see below). App Store and Google Play reviews need only your app's store id.
+- **Better: the InsightfulPipe MCP connected to Claude,** with any of these added: Google Business Profile, a Facebook Page, an Instagram business or creator account, a Meta ad account, a TikTok Ads account, X, YouTube or a LinkedIn Page. Then the skill reads reviews, comments and mentions itself, so there's nothing to export. TikTok ad comments are the exception: you paste those in (see below). App Store and Google Play reviews need only your app's store id.
 - **Which pages and locations are yours,** if your workspace also holds clients' accounts. The skill only reads the ones you pick.
 - **Optional:** three words for your voice, a contact route for complaints (email, phone or form), a sign-off, anything a reply must never mention, and the facts replies may quote (plans, features, policies). Without them it matches your Page's tone, points people to your website (a link in comment replies; named in words in review replies, which carry no links) and signs as "The {business} team". Without the facts, any answer that needs one gets a [fact needed] gap for you to fill.
 

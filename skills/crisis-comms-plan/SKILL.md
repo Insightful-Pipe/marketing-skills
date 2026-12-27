@@ -66,7 +66,7 @@ Keep rows whose query contains a brand term, sum impressions by Monday-to-Sunday
 
 Mailchimp gives each audience's size in `stats.member_count` (untested until connected). Klaviyo returns list names and ids but no sizes: in testing, `get_list` with a profile-count field came back without it. Ask the user for the counts from Klaviyo's Lists and segments page, and mark Klaviyo reach "pasted".
 
-**Followers (`facebook-pages`, `get_page_info`; `instagram`, `get_profile`, untested until connected).**
+**Followers (`facebook-pages`, `get_page_info`; `instagram` or `instagram-profile`, `get_profile`, untested until connected).**
 
 ```json
 {"platform": "facebook-pages", "action": "get_page_info", "workspace_id": "<WORKSPACE_ID>", "brand_id": "<BRAND_ID>", "page_id": "<PAGE_ID>", "fields": ["id", "name", "followers_count", "fan_count"]}
@@ -74,6 +74,8 @@ Mailchimp gives each audience's size in `stats.member_count` (untested until con
 ```json
 {"platform": "instagram", "action": "get_profile", "workspace_id": "<WORKSPACE_ID>", "brand_id": "<BRAND_ID>", "account_id": "<IG_USER_ID>", "instagram_account_id": "<IG_USER_ID>", "fields": ["id", "username", "followers_count"]}
 ```
+
+The Instagram body is for `instagram`. On `instagram-profile` (an account connected with Instagram itself), send `fields` as the text `user_id,username,followers_count` and leave out `instagram_account_id`.
 
 **The pause inventory.** What is due to go out, and what is spending:
 

@@ -221,7 +221,7 @@ The target is how the brand already writes, measured, not a generic list of bann
 |---|---|---|
 | LinkedIn Page | `linkedin-pages` `fetch_organization_posts`, then `fetch_share_statistics_per_post` | clicks, reactions, comments and shares per impression |
 | Facebook Page | `facebook-pages` `get_posts`, then `get_post_insights` for the 30 most recent | clicks per view |
-| Instagram | `instagram-profile` `get_media` | likes plus comments, against the account's median post |
+| Instagram | `instagram-profile` or `instagram` `get_media` | likes plus comments, against the account's median post |
 | X | `x-organic` `get_user_posts`, one page of 20 (X bills each read to the customer's own developer account) | engagements per impression |
 | Website | `google-analytics` `get_report` by page path with engagement time; the text from `wordpress` `get_posts`, or the E5 page reader for a page outside WordPress | engagement time per active user, pages with 100+ views |
 | Google Ads | the E4 query | lines with the verdict **wins** |
@@ -279,7 +279,7 @@ Customers have already written many of your best lines in reviews and comments. 
 | Google Play | `google-play` `reviews` | any public app, including a rival's |
 | Store product reviews | `woocommerce` `get_product_reviews` | |
 | Facebook comments | `facebook-pages` `get_posts`, then `get_comments` | the 20 most-commented posts |
-| Instagram comments | `instagram` `get_media`, then `get_media_comments` | the 20 most-commented posts |
+| Instagram comments | `instagram` or `instagram-profile` `get_media`, then `get_media_comments` | the 20 most-commented posts |
 | YouTube comments | `youtube-data` `get_commentthreads` | the brand's videos, and rivals' public videos on the same topic |
 | X mentions | `x-organic` `get_user_mentions` | one page; X bills each read to the customer's developer account |
 | Search Console | `google-search-console` `search_analytics` with the `query` dimension | only queries that start with how, why, what, can, is or does: the problem in the searcher's words |
@@ -340,6 +340,8 @@ Every body goes through `query_data` with the platform it names; replace the `<.
 - **Except on the App Store.** On the build run the same App Store call returned 50 reviews, then 0 a few minutes later. If an app that clearly has reviews comes back empty, try once more later before reporting "no reviews".
 - **Reconnect messages:** "Please reconnect your LinkedIn Page" and "X rejected the app keys" both came back on the build run. Skip that source, say which one, and keep going. LinkedIn Page and X reads are **untested until reconnected**; WordPress, WooCommerce and Instagram comments (`instagram`) are **untested until connected**.
 
+- **Instagram has two connections.** An Instagram account comes back under `instagram` when it was connected through Facebook, and under `instagram-profile` when it was connected with Instagram itself. Use the platform value the row shows; the bodies below work on both. One username under both is the same profile: read it once. On `instagram-profile`, comments need a Read & Write connection, and replies come back as rows with a `parent_id`: leave those out.
+
 Mode A, the brand's best copy:
 ```json
 {"platform": "linkedin-pages", "action": "fetch_organization_posts", "workspace_id": "<WORKSPACE_ID>", "brand_id": "<BRAND_ID>", "org_id": "<ORG_ID>", "count": 50}
@@ -363,7 +365,7 @@ Mode B, what customers wrote:
 {"platform": "google-play", "action": "reviews", "workspace_id": "<WORKSPACE_ID>", "app_id": "<PACKAGE_NAME>", "count": 200, "sort": 2}
 {"platform": "woocommerce", "action": "get_product_reviews", "workspace_id": "<WORKSPACE_ID>", "brand_id": "<BRAND_ID>", "auto_paginate": true}
 {"platform": "facebook-pages", "action": "get_comments", "workspace_id": "<WORKSPACE_ID>", "brand_id": "<BRAND_ID>", "page_id": "<PAGE_ID>", "post_id": "<POST_ID>", "fields": ["id", "message", "from", "created_time"], "limit": 100}
-{"platform": "instagram", "action": "get_media_comments", "workspace_id": "<WORKSPACE_ID>", "brand_id": "<BRAND_ID>", "account_id": "<INSTAGRAM_ACCOUNT_ID>", "media_id": "<MEDIA_ID>", "fields": ["id", "text", "timestamp", "username"], "limit": 50}
+{"platform": "instagram", "action": "get_media_comments", "workspace_id": "<WORKSPACE_ID>", "brand_id": "<BRAND_ID>", "account_id": "<INSTAGRAM_ACCOUNT_ID>", "media_id": "<MEDIA_ID>", "fields": "id,text,timestamp,username,parent_id", "limit": 50}
 {"platform": "youtube-data", "action": "get_commentthreads", "workspace_id": "<WORKSPACE_ID>", "brand_id": "<BRAND_ID>", "part": "snippet", "video_id": "<VIDEO_ID>", "max_results": 100, "order": "relevance", "text_format": "plainText"}
 {"platform": "x-organic", "action": "get_user_mentions", "workspace_id": "<WORKSPACE_ID>", "brand_id": "<BRAND_ID>", "account_id": "<X_USER_ID>", "max_results": 20}
 {"platform": "google-search-console", "action": "search_analytics", "workspace_id": "<WORKSPACE_ID>", "brand_id": "<BRAND_ID>", "site_url": "<SITE_URL>", "dimensions": ["query"], "start_date": "<START>", "end_date": "<END>", "row_limit": 1000}

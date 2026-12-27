@@ -25,7 +25,7 @@ The skill works with no connection at all. Ask for what's missing:
 
 If the InsightfulPipe MCP is connected, pull the data instead of asking for exports:
 
-1. Call `query_contexts` with `request="accounts"` for `platform="facebook-pages"`, `platform="instagram"` and `platform="facebook-ads"`. Note `workspace_id`, `brand_id`, the `page_id`, the Instagram `account_id` and the `ad_account_id`. The facebook-ads rows list `linked_fb_page_ids`; use the ad account linked to the Page. If there are several, ask.
+1. Call `query_contexts` with `request="accounts"` for `platform="facebook-pages"`, `platform="instagram"`, `platform="instagram-profile"` (an account connected with Instagram itself) and `platform="facebook-ads"`. Note `workspace_id`, `brand_id`, the `page_id`, the Instagram `account_id` and the `ad_account_id`. The facebook-ads rows list `linked_fb_page_ids`; use the ad account linked to the Page. One username under both Instagram platforms is the same profile: use the `instagram` row. If there are several, ask.
 2. Call `query_contexts` with `request="actions_details"` for the actions below and follow the body shapes it returns.
 
 ## How to pull the data
@@ -52,6 +52,7 @@ Then `get_post_insights` once per post, with `period` `lifetime`:
 - On a Page with many posts, run insights for the 40 most recent only.
 
 **Instagram posts and Reels.** `get_media` on `instagram` with `account_id`, `since` and `until`, fields `id`, `caption`, `media_type`, `media_product_type`, `permalink`, `timestamp`, `like_count` and `comments_count`. Then `get_media_insights` per media item with `period` `lifetime` and the metrics `reach`, `views`, `likes`, `comments`, `shares`, `saved`, `total_interactions`, `profile_visits` and `follows`.
+- On `instagram-profile`, send `fields` and `metric` (not `metrics`) as comma-separated text, leave out `period`, and page `get_media` with `after` until the posts are older than the window, because it takes no `since` or `until` there.
 - Meta returns different metrics for feed posts and Reels. If it refuses one for a media type, drop that metric for that type and run the call again once. Mark it "not returned".
 - This path is untested until an Instagram account is connected; its body shapes come from `actions_details`.
 
@@ -167,7 +168,7 @@ Only after the user says yes to the exact payloads. Show them first and report t
 | Campaign | `create_campaign` with `objective` (for bookings `OUTCOME_LEADS` or `OUTCOME_SALES`, for visits `OUTCOME_TRAFFIC`, for engagement `OUTCOME_ENGAGEMENT`) and `special_ad_categories` `[]` | One campaign for the picks. |
 | Ad set per pick | `create_adset` with `campaign_id`, `billing_event` `IMPRESSIONS`, the `optimization_goal`, `targeting` (geo, `targeting_automation.advantage_audience` 1, and the user's ages as `age_range`), `daily_budget` in cents, `end_time`, and for a pixel event `promoted_object` with `page_id`, `pixel_id` and `custom_event_type` | Budgets are in cents. With Advantage+ audience on, Meta refuses `age_max` (it is fixed at 65) and accepts `age_min` only from 18 to 25, so send the ages as `age_range`, which Meta treats as a suggestion. EU audiences may need `dsa_beneficiary` and `dsa_payor`. |
 | Creative from a Facebook post | `create_ad_creative` with `name` and `object_story_id` set to the post id from `get_posts` | Reuses the post, so its likes and comments stay. |
-| Creative from an Instagram post | `create_ad_creative` with `name`, `object_id` (the Page), `instagram_user_id`, `source_instagram_media_id`, and optionally `call_to_action_type` with `link_url` | Send nothing that describes another format (no copy, image or `object_story_spec`). |
+| Creative from an Instagram post | `create_ad_creative` with `name`, `object_id` (the Page), `instagram_user_id`, `source_instagram_media_id`, and optionally `call_to_action_type` with `link_url` | Send nothing that describes another format (no copy, image or `object_story_spec`). Take both Instagram ids from the `instagram` connection, which is linked to the Page. For a post read on `instagram-profile`, give the user the Boost button steps, or the steps to pick the post in Ads Manager. |
 | Ad | `create_ad` with `name`, `adset_id` and `creative` `{"creative_id": "..."}` | Created paused. |
 
 The Boost button itself isn't reachable through the API. For Boost-button picks, give the user the steps.

@@ -129,6 +129,8 @@ The report lists every ad group, including ones that never delivered, and return
 {"platform": "instagram", "action": "get_media", "account_id": "<IG_ACCOUNT_ID>", "instagram_account_id": "<IG_ACCOUNT_ID>",
  "fields": ["id", "timestamp", "media_type"], "since": "START", "until": "END", "auto_paginate": true}
 ```
+When `instagram` lists no account, check `instagram-profile` (an account connected with Instagram itself). There, send only `account_id`, `limit` 100 and `fields` as the text `id,timestamp,media_type`, and page with `after` until the posts are older than START.
+
 Count the posts in the window. Price the volume the client **wants**, not the volume they post today, and show both: a jump from 6 to 20 posts a month is a different job. The Instagram read is untested until an Instagram account is connected; if it fails, ask for the count.
 
 For any other ad platform, pasted counts work the same way.

@@ -28,7 +28,7 @@ One campaign, every channel, one message, and a budget that buys something you c
 
 **Connect what you can.** The plan works from the brief alone. Every connected source makes one part of it measured instead of assumed.
 
-1. Call `query_contexts` with `request="accounts"` and no platform. Note `workspace_id`, `brand_id` and the ids for `google-ads`, `facebook-ads`, `linkedin-ads`, `tiktok-ads`, `pinterest-ads`, `klaviyo`, `mailchimp`, `instagram-profile` (Instagram), `facebook-pages`, `linkedin-pages`, `google-analytics`, `google-sheets` and `social-media-scheduler`.
+1. Call `query_contexts` with `request="accounts"` and no platform. Note `workspace_id`, `brand_id` and the ids for `google-ads`, `facebook-ads`, `linkedin-ads`, `tiktok-ads`, `pinterest-ads`, `klaviyo`, `mailchimp`, `instagram-profile` or `instagram` (Instagram; the second is an account connected through Facebook), `facebook-pages`, `linkedin-pages`, `google-analytics`, `google-sheets` and `social-media-scheduler`.
 2. **One business per plan.** In an agency workspace, ask which business this campaign is for and use only its accounts. An account that belongs to another business is never read for this plan.
 3. Call `query_contexts` with `request="actions_details"` for each action named below on the platforms you will read, and follow the body shapes it returns.
 
@@ -120,7 +120,7 @@ For each line work out: normal daily spend (spend ÷ 90), CPM (spend ÷ impressi
 
 | Account | Posts | Reach per post |
 |---|---|---|
-| Instagram (platform `instagram-profile`) | `get_media` with `limit` 100, paging with `after` (`meta.paging.cursors.after`) until the posts are older than `<START>`; keep posts whose `timestamp` is in the window | `get_media_insights` with `media_id` and `metric` `"reach"`, one call per post |
+| Instagram (platform `instagram-profile` or `instagram`, whichever lists the account; the body is the same) | `get_media` with `limit` 100, paging with `after` (`meta.paging.cursors.after`) until the posts are older than `<START>`; keep posts whose `timestamp` is in the window | `get_media_insights` with `media_id` and `metric` `"reach"`, one call per post |
 | Facebook Page | `get_posts` with `page_id`, `since`, `until` | `get_post_insights` with `metrics` `["post_media_view"]` and `period` `lifetime` (views, not unique people: say so) |
 | LinkedIn Page (untested) | `fetch_organization_posts` with `org_id`, page with `start` | `fetch_share_statistics_per_post` with `org_id` and up to 20 `post_urns` (`impressionCount`) |
 

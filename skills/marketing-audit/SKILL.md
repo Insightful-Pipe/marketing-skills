@@ -238,7 +238,7 @@ The two reports come back grouped by flow (or campaign) and by message: sum the 
 ```json
 {"platform":"linkedin-pages","action":"fetch_organization_posts","workspace_id":"<WS>","brand_id":"<BRAND>","org_id":"<ORG_ID>","count":50}
 ```
-The LinkedIn Pages call is untested in this build (the test page needed reconnecting); its body follows the helper. Facebook leaves `shares` out of a post nobody shared. `<CUR_END_PLUS_1>` is the day after `<CUR_END>`. Count Instagram and LinkedIn posts by their timestamps inside the current window. Use `get_page_info` (Facebook) and `get_profile` (Instagram) for follower counts when the user wants them.
+The LinkedIn Pages call is untested in this build (the test page needed reconnecting); its body follows the helper. Facebook leaves `shares` out of a post nobody shared. `<CUR_END_PLUS_1>` is the day after `<CUR_END>`. An Instagram account connected through Facebook comes back under `instagram`: put that platform value in, the rest of the body stays the same. One username under both is the same profile: read it once. Count Instagram and LinkedIn posts by their timestamps inside the current window. Use `get_page_info` (Facebook) and `get_profile` (Instagram) for follower counts when the user wants them.
 
 | Check | Pass | Warn | Fail |
 |---|---|---|---|

@@ -64,7 +64,7 @@ Both X calls are untested: the test workspace's X connection was refused by X wh
 {"platform": "facebook-pages", "action": "get_comments", "workspace_id": "<WORKSPACE_ID>", "brand_id": "<BRAND_ID>", "page_id": "<PAGE_ID>", "post_id": "<POST_ID>", "fields": ["id", "message", "created_time", "like_count", "comment_count", "is_hidden"], "limit": 500}
 ```
 
-**4. Comments on your Instagram posts (`instagram`, `get_media` then `get_media_comments`),** untested until connected. `get_media` with `fields` including `timestamp` and `comments_count`, then `get_media_comments` with `media_id`. The comment list holds top-level comments only, so it can be shorter than `comments_count`.
+**4. Comments on your Instagram posts (`instagram` or `instagram-profile`, `get_media` then `get_media_comments`),** untested until connected. `get_media` with `fields` including `timestamp` and `comments_count`, then `get_media_comments` with `media_id`. On `instagram`, the comment list holds top-level comments only, so it can be shorter than `comments_count`. On `instagram-profile` (an account connected with Instagram itself), comments need a Read & Write connection: send `fields` as comma-separated text with `parent_id` in it, and count the rows without one, because the others are replies.
 
 **5. News and blog coverage (`dataforseo`, `content_analysis_search`).** Pages with the brand in the title, newest first, from the incident start to now:
 
@@ -200,7 +200,7 @@ Only after the user says yes to that one item. Show the exact payload first, run
 | Pause a Google Ads campaign | `update_campaign` (`google-ads`) with `campaign_id` and `status` "PAUSED" | Resume with "ENABLED" |
 | Post the statement on X, or reply | `create_post` (`x-organic`) with `text`, and `in_reply_to_post_id` for a reply | Billed to the user's X developer account per post, more with a link |
 | Post on Facebook, or reply to a comment | `create_post` or `reply_to_comment` (`facebook-pages`) | |
-| Reply to an Instagram comment | `reply_to_comment` (`instagram`) | Untested until connected |
+| Reply to an Instagram comment | `reply_to_comment` (`instagram` or `instagram-profile`) | Untested until connected |
 | Send the staff note | `post_message` (`slack`) with `body` `{"channel": "<CHANNEL_ID>", "text": "<NOTE>"}` | To the channel the user names |
 
 This skill never deletes a post or a comment, never hides criticism, and never sends the customer email itself.

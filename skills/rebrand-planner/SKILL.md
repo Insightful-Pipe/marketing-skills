@@ -121,7 +121,7 @@ WHERE ad_group_ad.status = 'ENABLED' AND campaign.status = 'ENABLED'
 |---|---|---|
 | Google Business Profile | `get_location_details` with `location_id` and `readMask` "title,websiteUri,profile" | `title`, `websiteUri`, `profile.description` |
 | Facebook Page | `get_page_info` with `page_id`, `fields` ["name", "username", "website", "about", "link"] | Name, username (vanity URL), website, about text. A Page without a username returns no `username` field. |
-| Instagram | `get_profile` with `account_id`, `fields` ["username", "name", "biography", "website"]. Use the platform the accounts call lists: `instagram-profile` for an Instagram login connection, `instagram` (also needs `instagram_account_id`) for one linked through Facebook | Username, display name, bio, link (a field that is empty on the profile is left out of the response) |
+| Instagram | `get_profile` with `account_id`, `fields` "username,name,biography,website". Use the platform the accounts call lists: `instagram-profile` for an Instagram login connection, `instagram` (also needs `instagram_account_id`) for one linked through Facebook | Username, display name, bio, link (a field that is empty on the profile is left out of the response) |
 | LinkedIn Page | `fetch_organization_details` with `org_id` | Localized name, vanity name, website |
 | Merchant Center | `get_business_info` with `merchant_id` | Business name, address and customer service details |
 | App Store | `lookup_by_id` with `app_id` (number) | `title`, `developer`, `developer_url` |

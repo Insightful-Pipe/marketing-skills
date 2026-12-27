@@ -432,7 +432,7 @@ For one campaign, finished or still running, across every channel it used.
    "statistics": ["recipients", "delivered", "opens_unique", "clicks_unique", "conversions", "conversion_value"]}}}}
 ```
 - **Mailchimp** (untested until connected): `list_reports` with `since_send_time` and `before_send_time` around the flight; match `campaign_title`.
-- **Organic posts:** Facebook Pages `get_posts` with `since` and `until`; Instagram `get_media` with `since` and `until` (untested until connected); LinkedIn Pages `fetch_organization_posts`, then `fetch_share_statistics_per_post` for the matched posts (untested). A post belongs to the campaign when its link carries the `utm_campaign`, it uses the campaign hashtag, or the user lists it.
+- **Organic posts:** Facebook Pages `get_posts` with `since` and `until`; Instagram `get_media` with `since` and `until` on `instagram`, or paged with `after` until the posts are older than the flight on `instagram-profile`, whichever lists the account (untested until connected); LinkedIn Pages `fetch_organization_posts`, then `fetch_share_statistics_per_post` for the matched posts (untested). A post belongs to the campaign when its link carries the `utm_campaign`, it uses the campaign hashtag, or the user lists it.
 ```json
 {"platform": "facebook-pages", "action": "get_posts", "page_id": "<PAGE_ID>",
  "fields": ["id", "message", "created_time", "permalink_url", "reactions.summary(true)", "comments.summary(true)", "shares"],

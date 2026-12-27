@@ -62,6 +62,8 @@ Count distinct `campaign_id` and `ad_id` over rows with impressions above 0. An 
 {"platform": "instagram", "action": "get_media", "account_id": "<IG_ACCOUNT_ID>", "instagram_account_id": "<IG_ACCOUNT_ID>",
  "fields": ["id", "timestamp", "media_type"], "since": "START", "until": "END", "auto_paginate": true}
 ```
+When `instagram` lists no account, check `instagram-profile` (an account connected with Instagram itself). There, send only `account_id`, `limit` 100 and `fields` as the text `id,timestamp,media_type`, and page with `after` until the posts are older than START.
+
 Count the posts in the window. If `get_posts` returns exactly 100, run it again with a higher `limit`. The Instagram read is untested until an Instagram account is connected; if it fails, ask for the count.
 
 **Google Sheets** (when the timesheet or backlog lives in a sheet):

@@ -23,7 +23,7 @@ Ask these in one message, and use the defaults when the user doesn't know:
 8. **Restrictions:** categories the user won't accept (alcohol, gambling, a competitor of a current sponsor), and any sponsor that holds category exclusivity.
 
 Then, if the InsightfulPipe MCP is connected:
-1. Call `query_contexts` with `request="accounts"` for `google-analytics`, `klaviyo`, `mailchimp`, `instagram`, `facebook-pages`, `linkedin-pages`, `youtube-data`, `youtube-analytics`, `ads-libraries` and `dataforseo`. Note `workspace_id`, `brand_id` and each source id.
+1. Call `query_contexts` with `request="accounts"` for `google-analytics`, `klaviyo`, `mailchimp`, `instagram`, `instagram-profile`, `facebook-pages`, `linkedin-pages`, `youtube-data`, `youtube-analytics`, `ads-libraries` and `dataforseo`. Note `workspace_id`, `brand_id` and each source id.
 2. **One organisation per proposal.** Agency workspaces mix businesses. Ask which sources belong to the organisation seeking sponsors, and use only those.
 3. Call `query_contexts` with `request="actions_details"` for every action named below, and follow the body shapes it returns.
 
@@ -49,7 +49,7 @@ One row per claim: what it is, the number, the unit, the source, the date range,
 | Email recipients per send, open and click rate | Klaviyo | `get_campaign_report`, `timeframe` `last_90_days`, filter `equals(send_channel,"email")`, statistics `recipients`, `delivered`, `opens_unique`, `clicks_unique` |
 | Email list size, open and click rate | Mailchimp | `list_lists`, read `stats.member_count`, `stats.open_rate`, `stats.click_rate` (untested until connected) |
 | Facebook followers | Facebook Pages | `get_page_info` with fields `followers_count` |
-| Instagram followers | Instagram | `get_profile` with fields `followers_count` (untested until connected) |
+| Instagram followers | Instagram | `get_profile` with fields `followers_count`, on `instagram` or `instagram-profile`, whichever lists the account (untested until connected) |
 | LinkedIn followers and their industries and seniority | LinkedIn Pages | `fetch_total_follower_count`, `fetch_follower_statistics` (untested until connected) |
 | YouTube subscribers and views | YouTube | `get_channels` (platform `youtube-data`, `part` `statistics`) |
 | YouTube viewer age and gender | YouTube | `demographics` (platform `youtube-analytics`), `ageGroup`, `gender`, metric `viewerPercentage` |

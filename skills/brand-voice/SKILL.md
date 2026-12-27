@@ -13,7 +13,7 @@ It also runs one mode on its own: the **website messaging audit** (after Step 7)
 
 You need the InsightfulPipe MCP connected with at least one source of the brand's own copy: a Google Ads or Meta ad account, a Facebook Page, Instagram or a LinkedIn Page, or a website DataForSEO can read. Without any of them, use "Without a connection" at the end.
 
-1. Call `query_contexts` with `request="accounts"` for `google-ads`, `facebook-ads`, `facebook-pages`, `instagram-profile`, `linkedin-pages`, `google-search-console` and `dataforseo`. Note `workspace_id`, each row's own `brand_id` (accounts of one business can sit under different brands), and the account, page, site or organisation id. In an agency workspace, ask which business this guide is for, and read only that business's accounts.
+1. Call `query_contexts` with `request="accounts"` for `google-ads`, `facebook-ads`, `facebook-pages`, `instagram-profile`, `instagram`, `linkedin-pages`, `google-search-console` and `dataforseo`. Note `workspace_id`, each row's own `brand_id` (accounts of one business can sit under different brands), and the account, page, site or organisation id. In an agency workspace, ask which business this guide is for, and read only that business's accounts.
 2. Call `query_contexts` with `request="actions_details"` for every read in "The calls" below, and follow the body shapes it returns, with the exceptions listed under "How to run the queries".
 3. Ask the user, and use the defaults when they don't know:
    - **The brand in one line:** what it does and for whom. Default: inferred from the ads and pages; say it's an inference.
@@ -91,7 +91,7 @@ Match ad → creative id → `body` (primary text) and `title` (headline). Prima
 ```
 `get_posts` refuses nested fields such as `likes.summary(true)`, even though the helper lists them, so these calls return no comment counts. `shares` can be missing from a post (it was missing on every post of the page read on the build run); count a missing field as 0. One insights call per post; read at most the 30 most recent posts.
 
-**Instagram posts**
+**Instagram posts** (an account connected through Facebook comes back under `instagram`: put that platform value in, the rest of the body stays the same. One username under both is the same profile: read it once.)
 ```json
 {"platform": "instagram-profile", "action": "get_media", "workspace_id": "<WORKSPACE_ID>", "brand_id": "<BRAND_ID>", "account_id": "<INSTAGRAM_USER_ID>", "fields": "id,caption,media_type,media_product_type,permalink,timestamp,comments_count,like_count", "limit": 50}
 ```

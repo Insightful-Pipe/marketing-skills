@@ -42,7 +42,7 @@ The skill works with no connection at all. For each signal, use the first source
 | 3. Direct and returning users | `google-analytics` `get_report` | GA4 monthly users by default channel group and by new or returning |
 | 4. Paid brand defence | `google-ads` `gaql` | Brand campaign CPC and search impression share by month |
 | 5. Reviews | `google-my-business` `get_reviews`; `google-play` `app_details`, `reviews`; `apple-store` `lookup_by_id`, `reviews` | Review exports with date and star rating |
-| 6. Followers | `facebook-pages` `get_page_info`; `instagram-profile` `get_profile`; `linkedin-pages` `fetch_follower_statistics_time_bound`; `tiktok-pages` `get_user_info`; `youtube-analytics` `channel` | Follower counts by month from each platform's insights |
+| 6. Followers | `facebook-pages` `get_page_info`; `instagram-profile` or `instagram` `get_profile`; `linkedin-pages` `fetch_follower_statistics_time_bound`; `tiktok-pages` `get_user_info`; `youtube-analytics` `channel` | Follower counts by month from each platform's insights |
 | 7. AI answer mentions | Not pulled here. Read the latest output of `ai-search-visibility` if installed | "Mentioned in X of N answers" for this month and last |
 | 8. Survey | Not a connector | The counts from step 6 above |
 | Tracker history | `google-sheets` `get_sheet_peak`, `query_sheet_data` | A pasted table of past months |
@@ -128,7 +128,7 @@ LIMIT 500
 | Platform | Call | Gives |
 |---|---|---|
 | Facebook Pages | `get_page_info` with `page_id`, `fields` ["followers_count", "fan_count"] | Today's total only |
-| Instagram | `get_profile` with `account_id`, `fields` ["followers_count", "media_count"] | Today's total only |
+| Instagram | `get_profile` with `account_id`, `fields` "followers_count,media_count", on the platform that lists the account | Today's total only |
 | TikTok | `get_user_info` with `account_id`, `fields` ["follower_count", "likes_count", "video_count"] | Today's total only |
 | LinkedIn Pages | `fetch_follower_statistics_time_bound` with `org_id`, `start_ms`, `end_ms` (epoch ms), `granularity` "MONTH" | Follower gains per month |
 | YouTube | `channel` with `channel_id`, `dimensions` ["month"], `metrics` ["subscribersGained", "subscribersLost", "views"], `sort` "month" | Gains and losses per month |
