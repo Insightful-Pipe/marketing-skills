@@ -1,8 +1,28 @@
 # Free Claude Marketing Skills by InsightfulPipe
 
+[![GitHub stars](https://img.shields.io/github/stars/Insightful-Pipe/marketing-skills?style=social)](https://github.com/Insightful-Pipe/marketing-skills/stargazers)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Free, MIT-licensed Claude skills for the whole marketing job: Google, Meta, LinkedIn, TikTok and other ads, GA4 and conversion tracking, SEO and AI search, content and copywriting, email, social media, PR, sales, local, e-commerce and app growth. Download any of the 410+ skills from this repository, or install them all in Claude Code as one plugin. Skills that need numbers pull them through [InsightfulPipe](https://insightfulpipe.com) MCP servers, so there is nothing to export, and you can also paste an export or describe the situation instead. Each one runs the analysis or writes the deliverable and comes back with the findings, the fixes and a plan.
 
 Browse the skills with their worked sample runs at **[insightfulpipe.com/marketing-claude-skills](https://insightfulpipe.com/marketing-claude-skills)**.
+
+## Quick start
+
+Install one area as a Claude Code plugin, for example Google Ads:
+
+```
+/plugin marketplace add Insightful-Pipe/google-ads-skills
+/plugin install insightfulpipe-google-ads@insightfulpipe-google-ads
+```
+
+Then ask Claude:
+
+> Audit my Google Ads account and tell me the five fixes worth the most money.
+
+Every other area, and other ways to install, are under [Install](#install).
+
+**If these skills save you time, [star this repository](https://github.com/Insightful-Pipe/marketing-skills) so other marketers can find it.**
 
 ## What's in a skill
 
@@ -716,6 +736,8 @@ Creative, hook and audience analysis for TikTok Ads.
 <!-- SKILLS:END -->
 
 Every reviewed skill is added here as soon as it passes review, and its page on insightfulpipe.com follows. This repository syncs with the site twice a day.
+
+Found a skill useful? [Star the repository](https://github.com/Insightful-Pipe/marketing-skills), or [open an issue](https://github.com/Insightful-Pipe/marketing-skills/issues) to suggest the next skill.
 
 ## License
 
