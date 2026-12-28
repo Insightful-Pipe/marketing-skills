@@ -37,5 +37,5 @@ Nothing. It reads your pages, search data and ad results and writes a draft. Pri
 ## Tips
 
 - One reader per sheet. For three personas, ask for three sheets; they share one proof ledger.
-- Paste the ad text of your LinkedIn creatives if the connector doesn't return it.
+- Have the ad text of your LinkedIn creatives ready, in case Claude asks for it.
 - Run it again each quarter: what buyers search for and click on changes, and so should the order of the blocks.

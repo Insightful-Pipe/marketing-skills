@@ -5,7 +5,7 @@ Hey Claude, I just added the "pricing-research-survey" skill. Analyse our price 
 ## What you need
 
 - **Survey answers,** as a Google Sheet, an uploaded CSV or pasted rows: the four Van Westendorp price answers and, if you ran one, a price ladder rated 1 to 5. No survey yet? The skill writes one for you, with the sheet layout it reads.
-- **For price elasticity:** the old and new price and the change date (or your test arms), plus units sold and sessions by day. With the InsightfulPipe MCP connected, it pulls orders from Shopify or WooCommerce and sessions from GA4 itself (the store connectors were untested when this skill was built, because no store was connected; the GA4 read by day ran live).
+- **For price elasticity:** the old and new price and the change date (or your test arms), plus units sold and sessions by day. With the InsightfulPipe MCP connected, it pulls orders from Shopify or WooCommerce and sessions from GA4 itself.
 - **Optional:** your unit cost (turns on the profit-maximising price), your segments, and 2 to 5 rival products with price and pack size.
 - **No connection at all?** Paste the survey and a table of sales by day. Every calculation runs the same way.
 

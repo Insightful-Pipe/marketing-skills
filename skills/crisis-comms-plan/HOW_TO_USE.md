@@ -6,7 +6,7 @@ Hey Claude, I just added the "crisis-comms-plan" skill. Write our crisis communi
 
 - **A short description of the business:** what you sell, to whom, how many customers, whether you hold personal data or sell physical products, and any past incidents.
 - **The people:** who leads, who speaks, who gives legal review, and a backup for each. Missing people show up as gaps; the skill never invents a name.
-- **Optional: the InsightfulPipe MCP connected** to GA4, Search Console, Klaviyo or Mailchimp, Facebook Pages, Instagram, the Social Media Scheduler, Meta Ads or Google Ads. The skill then reads your channel reach, followers, Mailchimp list sizes, the branded search baseline and everything scheduled or running. Brand mention and support ticket counts (and Klaviyo list sizes) are still pasted, since no connector reads them. Without a connection, paste all of it.
+- **Optional: the InsightfulPipe MCP connected** to GA4, Search Console, Klaviyo or Mailchimp, Facebook Pages, Instagram, the Social Media Scheduler, Meta Ads or Google Ads. The skill then reads your channel reach, followers, Mailchimp list sizes, the branded search baseline and everything scheduled or running. Paste brand mention and support ticket counts, and Klaviyo list sizes. Without a connection, paste all of it.
 
 ## Example requests
 

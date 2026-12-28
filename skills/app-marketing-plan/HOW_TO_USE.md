@@ -41,4 +41,4 @@ Nothing. It reads public store data and, for a live app, your analytics and ad a
 
 - Give it the store search terms you'd type yourself, and say which ones describe what the app does.
 - Run it again after the soft launch with the measured retention, payer rate and cost per install: the ceiling and the targets update.
-- Apple Ads, AppLovin and your attribution tool have no connector; export spend, installs and day 7 retention from them and paste the numbers.
+- From Apple Ads, AppLovin and your attribution tool, export spend, installs and day 7 retention and paste the numbers.

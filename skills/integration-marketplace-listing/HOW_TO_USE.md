@@ -7,7 +7,7 @@ Hey Claude, I just added the "integration-marketplace-listing" skill. Our bookin
 - **Nothing connected is required.** Paste each listing (or its URL), the last 30 days of numbers from each marketplace dashboard (listing visits, installs, rating, review count, the date of the newest review), and 2 to 4 rival listings per marketplace.
 - **The words buyers search for.** Type the job into each marketplace's search box and paste the suggestions it shows. They beat any guess.
 - **For the "where next" call:** roughly what share of your customers use each host platform you're considering (WordPress, Shopify, Wix, Google Workspace, HubSpot), whether the integration exists, and how many weeks it would take to build.
-- **The InsightfulPipe MCP, if you want it to read for you.** The site crawler reads public listing pages where the store allows it (Shopify App Store pages give it the rating and review count; WordPress.org and Atlassian pages blocked it when this skill was built), the screenshot tool captures listings side by side, and GA4 shows the sign-ups each marketplace sends. Google search volume through DataForSEO is optional and was untested when this skill was built.
+- **The InsightfulPipe MCP, if you want it to read for you.** The site crawler reads public listing pages where the store allows it (Shopify App Store pages give it the rating and review count; WordPress.org and Atlassian pages blocked it when this skill was built), the screenshot tool captures listings side by side, and GA4 shows the sign-ups each marketplace sends. Google search volume through DataForSEO is optional.
 
 ## Example requests
 

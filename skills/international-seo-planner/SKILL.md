@@ -193,7 +193,7 @@ Only after the user says yes to the exact change. Show the full payload first, a
 
 | Fix | Action | Notes |
 |---|---|---|
-| Submit the hreflang sitemap to Google | `submit_sitemap` on `google-search-console` with `site_url` and the sitemap URL | Only after the user has published the file and confirms it is live. Untested until a Read & Write Search Console connection is used; check the body with `actions_details` first. |
+| Submit the hreflang sitemap to Google | `submit_sitemap` on `google-search-console` with `site_url` and `feedpath` (the full sitemap URL) | Only after the user has published the file and confirms it is live. |
 | Submit the hreflang sitemap to Bing | `submit_sitemap` on `bing-webmaster` with `site_url` and `feed_url` | Same condition. |
 
 Everything else is a change on the site (tags, canonicals, templates, redirects) or in Bing Webmaster settings. Write it out; the user or their developer makes it.

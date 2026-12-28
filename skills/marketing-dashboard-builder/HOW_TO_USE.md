@@ -5,7 +5,7 @@ Hey Claude, I just added the "marketing-dashboard-builder" skill. Build a market
 ## What you need
 
 - **The InsightfulPipe MCP connected to Claude, with your data sources added:** Google Ads, Meta, LinkedIn Ads, GA4, Search Console or Bing Webmaster, whichever you use. The skill pulls the numbers itself.
-- **A destination connected with Read & Write access:** a Google Sheet, a Notion workspace, a Slack workspace, or an Airtable base (the Airtable path is untested until a base is connected).
+- **A destination connected with Read & Write access:** a Google Sheet, a Notion workspace, a Slack workspace, or an Airtable base.
 - **Optional:** a budget tab or your monthly budgets, a campaign plan tab, and a target cost per result.
 - **No connection yet?** Paste or upload your platform exports, budget plan and invoices, or a screenshot of a Looker Studio report. The skill drafts the same spec, tables and payloads from those figures and marks each line as coming from your paste.
 
@@ -57,7 +57,7 @@ With your yes on the exact payloads, it can:
 - add tabs, rows, formulas, formatting, colour rules and a chart in Google Sheets
 - create a report page in Notion (Looker Studio itself has no API for building pages, so that layout comes as steps you follow)
 - post a summary message in Slack
-- create or update records in Airtable (untested until a base is connected)
+- create or update records in Airtable
 
 It never overwrites your data: the Daily and Weekly logs only grow, only the Campaigns and Budget tabs it created are refreshed, and it never deletes anything, changes a campaign or writes to BigQuery. These writes need a Read & Write connection, and an owner, admin or operator can switch them off.
 

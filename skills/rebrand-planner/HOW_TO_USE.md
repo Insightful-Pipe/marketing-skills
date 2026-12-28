@@ -26,7 +26,7 @@ Hey Claude, I just added the "rebrand-planner" skill. We launched the new name s
 
 1. **The decision:** keep, refresh, reposition, rename, or rename with a new domain, with each of your reasons tested against evidence and what a rename puts at risk in branded clicks.
 2. **A name check:** search volume for the old and new names, who already uses the new name in search, and the gates to clear first (trademark, domain, handles).
-3. **The asset inventory:** every connected profile, listing, ad account and email sender that still shows the old name, plus what no connector can see.
+3. **The asset inventory:** every connected profile, listing, ad account and email sender that still shows the old name, plus the places to check by hand.
 4. **A work plan scheduled backwards from launch day** by each item's lead time, with anything already late flagged.
 5. **The announcement order:** who hears first, and when.
 6. **A baseline and targets** for the handover, then a **weekly report** after launch: how much brand search has moved to the new name, and whether total brand demand is holding.

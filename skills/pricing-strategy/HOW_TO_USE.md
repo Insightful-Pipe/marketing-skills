@@ -7,11 +7,11 @@ Hey Claude, I just added the "pricing-strategy" skill. Work out what we should c
 - **The InsightfulPipe MCP connected to Claude, with DataForSEO available.** The skill reads each rival's pricing page and pulls Google Ads search volumes and CPCs itself. A typical run is 5 to 7 paid DataForSEO calls: one per pricing page and one keyword call.
 - **3 to 5 rivals.** Name them or paste their pricing URLs. If you don't, the skill proposes the category leaders and checks with you before reading anything.
 - **Two or three customer sizes** in the unit that drives cost in your category (staff, seats, contacts, locations). Without them it uses a small, typical and large buyer.
-- **Optional:** Search Console and GA4 (how searchers reach your pricing and whether that traffic signs up), and Stripe (plan mix, discounts and cancellations; untested until a Stripe account is connected). Also optional: what one customer gains a month and what one costs you to serve, which turns on the value check.
+- **Optional:** Search Console and GA4 (how searchers reach your pricing and whether that traffic signs up), and Stripe (plan mix, discounts and cancellations). Also optional: what one customer gains a month and what one costs you to serve, which turns on the value check.
 - **No DataForSEO?** Paste each rival's plans, prices, limits and free plan or trial, and any keyword volumes you have. The skill runs the same decisions on that and marks the search signals unknown.
 - **For the offer mode:** your price, cost per sale and refund rate, plus any reviews, sales call notes or tickets. WooCommerce or Shopify fills in refunds and reviews, Search Console shows objection searches, and the public ad libraries show rival offers.
 - **For regional pricing:** your home price and sales by country (GA4, WooCommerce, Shopify or a billing export). The skill reads the World Bank's purchasing power figures and local rival prices, including app store prices per country.
-- **For announcements:** what changes, the date and who is affected. Klaviyo, Mailchimp, Shopify, WooCommerce, GA4 or Stripe size the affected customers; Klaviyo or Mailchimp give the baseline for unsubscribes and complaints. Mailchimp, Shopify and WooCommerce paths are untested until one is connected.
+- **For announcements:** what changes, the date and who is affected. Klaviyo, Mailchimp, Shopify, WooCommerce, GA4 or Stripe size the affected customers; Klaviyo or Mailchimp give the baseline for unsubscribes and complaints.
 
 ## Example requests
 

@@ -51,7 +51,7 @@ With your yes on the exact change, it can:
 - create an ad with keyword insertion, a countdown or customizers (paused), after you've uploaded the customizer sheet it gives you
 - create a Performance Max asset group (paused), add search themes, upload and link your images and videos, swap a weak asset, or create a responsive display ad (paused)
 
-Customizer values, new text in an existing asset group and Demand Gen ads have no connector action, so the skill hands them over as finished text to enter in Google Ads.
+Customizer values, new text in an existing asset group and Demand Gen ads come as finished text to enter in Google Ads.
 
 It never pauses or removes your old ad in the same step, and never changes bids, budgets, keywords or audience signals.
 

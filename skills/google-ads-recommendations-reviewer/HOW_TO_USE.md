@@ -43,7 +43,7 @@ With your yes on the exact change, through the connector, it can:
 - add sitelinks or callouts written from your own pages
 - pause auto-apply recommendation types
 
-Dismissing a recommendation and switching off asset automation have no connector action, so the skill gives you the clicks for those.
+For dismissing a recommendation and switching off asset automation, the skill gives you the exact clicks.
 
 ## Tips
 

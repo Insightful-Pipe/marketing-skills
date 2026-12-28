@@ -8,7 +8,7 @@ Hey Claude, I just added the "ux-microcopy-writer" skill. Review the buttons, la
 - **Your house style,** if you have one. Without it, the skill uses sentence case, "you" and "we", contractions and no exclamation marks.
 - **Your character limits,** if your design system has them, and whether the interface is translated. Without them, the skill uses its starting limits per component and says so.
 - **Words that must not change:** plan and product names, legal and consent text.
-- Optional, through the InsightfulPipe MCP: **GA4** (forms started and not sent, 404 views, site search terms), **DataForSEO** (reads the button, link and label text on a page), the **site crawler** (checks your 404 page) and **Microsoft Clarity** (dead clicks, rage clicks and quick backs by page; untested until a Clarity project is connected). With these, the skill starts from the pages where people get stuck.
+- Optional, through the InsightfulPipe MCP: **GA4** (forms started and not sent, 404 views, site search terms), **DataForSEO** (reads the button, link and label text on a page), the **site crawler** (checks your 404 page) and **Microsoft Clarity** (dead clicks, rage clicks and quick backs by page). With these, the skill starts from the pages where people get stuck.
 
 ## Example requests
 

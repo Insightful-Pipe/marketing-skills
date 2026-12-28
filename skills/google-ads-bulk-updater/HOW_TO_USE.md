@@ -37,7 +37,7 @@ Hey Claude, I just added the "google-ads-bulk-updater" skill. Here is my Google 
 
 Nothing until you say yes to the exact payloads. Then it can update responsive search ad text and final URLs, campaign and ad group tracking templates and final URL suffixes, and Performance Max landing pages, and write the sheet to a new tab in Google Sheets. It reads every changed item back afterwards to show it worked.
 
-Ads with pinned lines, keyword URLs and assets go through the Editor import: the connector can't keep pins, and it has no action that edits a keyword's URL or an existing asset. It never pauses, enables or removes anything, and never touches bids or budgets.
+Ads with pinned lines, keyword URLs and assets go through the Editor import, so pins stay and an old asset never runs next to the new one. It never pauses, enables or removes anything, and never touches bids or budgets.
 
 ## Tips
 

@@ -37,7 +37,7 @@ Hey Claude, I just added the "store-site-search-analyst" skill. Run the analysis
 
 With your yes on the exact change, and with the store connected with a Read & Write connection, it can add tags and change product titles on Shopify and WooCommerce, and change product names on Magento.
 
-It never creates redirects, synonyms or pins: no connector can, so it writes them out with the steps for your platform. It never changes prices, stock or what is published.
+It writes out redirects, synonyms and pins for you, with the steps for your platform. It never changes prices, stock or what is published.
 
 ## Tips
 

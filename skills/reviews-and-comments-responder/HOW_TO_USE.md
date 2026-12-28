@@ -48,8 +48,8 @@ Hey Claude, I just added the "reviews-and-comments-responder" skill. Draft repli
 Only after you approve the exact reply, one at a time, it can:
 - reply to a Google review
 - reply to a Facebook Page or Meta ad comment, or hide spam, scams and abuse (one at a time or as one approved batch per post)
-- reply to or hide an Instagram comment (untested until an Instagram account is connected)
-- reply to an X mention, or hide a spam reply under your own X post (untested: the X calls haven't been run live yet)
+- reply to or hide an Instagram comment
+- reply to an X mention, or hide a spam reply under your own X post
 - reply to a YouTube comment
 
 It never deletes anything. You post these yourself, from the drafts: TikTok replies (TikTok doesn't share comment text through the API, so you paste those comments in), LinkedIn replies, Google Play and App Store replies, and YouTube pins and hearts.

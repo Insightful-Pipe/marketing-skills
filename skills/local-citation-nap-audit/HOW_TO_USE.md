@@ -40,4 +40,4 @@ Nothing. It's read only, and every fix comes with where to make it. If your site
 
 - Run it after a move, a new phone number or a rebrand, and then every quarter.
 - Fix the duplicates and the wrong phone numbers before you add any new listing.
-- Paste your Apple Maps and Bing Places details: there's no connector for them, so the skill can only check them through search results otherwise.
+- Paste your Apple Maps and Bing Places details. Otherwise the skill checks them through search results.

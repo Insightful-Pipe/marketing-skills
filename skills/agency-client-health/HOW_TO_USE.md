@@ -8,7 +8,7 @@ Hey Claude, I just added the "agency-client-health" skill. Check the health of e
 - **A minute to confirm the client map.** The skill groups your connected accounts into clients and asks you to check the grouping before it grades anything.
 - **Each client's main result and target cost per result,** if you have them. Without them, it uses each ad platform's own conversions and grades the trend.
 - **For budget pacing:** your monthly budgets per client and platform, from a connected Google Sheet or pasted, and each client's tolerance (10% either side if you don't say). With no ad account connected, paste month-to-date and last-7-day spend per line instead.
-- **For the access audit:** the list of who should have access, who is leaving, and the user lists the connector can't read (GA4, Tag Manager, Search Console, Meta Business settings, LinkedIn, TikTok, Shopify, Klaviyo), pasted or as screenshots. Google Ads users and manager links, and the Meta account's owner and partners, are read live, and so are LinkedIn Page admins and Merchant Center users when those are connected.
+- **For the access audit:** the list of who should have access, who is leaving, and the user lists of GA4, Tag Manager, Search Console, Meta Business settings, LinkedIn, TikTok, Shopify and Klaviyo, pasted or as screenshots. Google Ads users and manager links, and the Meta account's owner and partners, are read live, and so are LinkedIn Page admins and Merchant Center users when those are connected.
 
 ## Example requests
 

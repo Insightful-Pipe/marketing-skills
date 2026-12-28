@@ -4,8 +4,8 @@ Hey Claude, I just added the "marketing-data-warehouse" skill. Check our marketi
 
 ## What you need
 
-- **A warehouse, or its schema.** With BigQuery connected through the InsightfulPipe MCP, the skill reads the schema and runs read-only SELECT queries itself (the PostgreSQL and MySQL connectors follow the same steps and are untested until connected). With Snowflake, Redshift, SQL Server or nothing connected, paste the schema (the skill gives you the one query to run) and a few sample rows.
-- **Your ad accounts connected through the InsightfulPipe MCP,** for the live reconciliation: Google Ads and Meta Ads were tested live; Microsoft Ads, LinkedIn Ads and TikTok Ads use the same steps and are untested until connected. Without them, paste each platform's daily spend export.
+- **A warehouse, or its schema.** With BigQuery connected through the InsightfulPipe MCP, the skill reads the schema and runs read-only SELECT queries itself. PostgreSQL and MySQL follow the same steps. With Snowflake, Redshift, SQL Server or nothing connected, paste the schema (the skill gives you the one query to run) and a few sample rows.
+- **Your ad accounts connected through the InsightfulPipe MCP,** for the live reconciliation: Google Ads, Meta Ads, Microsoft Ads, LinkedIn Ads and TikTok Ads. Without them, paste each platform's daily spend export.
 - **Your reporting currency and time zone,** and how many days your scheduled load rewrites. Without them, the skill uses the biggest account's currency and time zone and asks to see the scheduled query.
 
 ## Example requests

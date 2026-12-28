@@ -36,7 +36,7 @@ Hey Claude, I just added the "conversion-reconciliation" skill. Reconcile March 
 
 ## What you get
 
-1. **A source list:** every ad account, GA4 property and store of the business, marked active, idle, broken, unknown or untested until connected.
+1. **A source list:** every ad account, GA4 property and store of the business, marked active, idle, broken, unknown or not connected.
 2. **A reconciliation table:** for each platform, three checks: clicks against GA4 sessions, conversions against GA4 key events, and conversion value against GA4 revenue and store sales. Each is graded match, explained, investigate or not graded.
 3. **The gaps, explained with numbers:** how much is view-through, phone calls, lead-gen forms or the click-date shift, and how much is left over.
 4. **An investigate list,** ranked by spend, with the one check that would confirm each problem.

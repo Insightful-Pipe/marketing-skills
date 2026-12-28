@@ -47,5 +47,5 @@ It offers these only for events that actually fire. It never changes your produc
 ## Good to know
 
 - If your GA4 property only tracks the marketing site, the report shows the journey up to the signup click and gives you the tracking plan for the rest. That is often the most useful first result.
-- Finding which early action predicts users staying needs user-level data: a GA4 BigQuery export connected through InsightfulPipe (not yet tested on a live account), or numbers from your own product analytics.
+- Finding which early action predicts users staying needs user-level data: a GA4 BigQuery export connected through InsightfulPipe, or numbers from your own product analytics.
 - Run it again a few weeks after a change to see whether the step rate moved.

@@ -4,7 +4,7 @@ Hey Claude, I just added the "b2b-lead-enrichment" skill. Clean my inbound lead 
 
 ## What you need
 
-- **The InsightfulPipe MCP connected to Claude.** The enrichment crawlers are built in. Add Google Sheets if your leads live in a sheet, or Airtable if they live in a base (the Airtable path is untested until a base is connected).
+- **The InsightfulPipe MCP connected to Claude.** The enrichment crawlers are built in. Add Google Sheets if your leads live in a sheet, or Airtable if they live in a base.
 - **Your ICP:** core and adjacent industries, an employee range, the regions you sell to, and up to 8 technologies that signal a good fit. Leave out what you don't know; that part of the score is skipped.
 - **Domains to exclude:** your own, current customers and competitors.
 - **For the weekly watch:** your target accounts (name and domain), the deals sales is already working, the team your product serves, and last week's watch table if you have one. Connections are optional: you can paste what you saw instead.
@@ -49,7 +49,7 @@ Hey Claude, I just added the "b2b-lead-enrichment" skill. Score my leads, then w
 With your yes on the exact change, it can:
 - write the enriched list to a new tab in your Google Sheet (it never overwrites your source tab)
 - save each week's signal watch table to a new tab, so next week's run can show what changed
-- write scores back to Airtable records, or add new accounts there (untested until a base is connected)
+- write scores back to Airtable records, or add new accounts there
 
 It never sends email and never guesses personal contact details.
 

@@ -8,7 +8,7 @@ Hey Claude, I just added the "email-sequence-builder" skill. Read my Klaviyo acc
 - **The product pages to read,** or a short description of what you sell.
 - **One goal for the sequence,** like a first purchase, a finished setup or a booked call.
 - **Your limits,** if you have them: how many emails, whether discounts are allowed, and where your subscribers live.
-- **For store flows (back in stock, low stock, price drop, refill reminders):** Shopify, WooCommerce or Magento connected, or an orders and inventory export. The store paths are written from the API schema and haven't been tested on a live store yet. Klaviyo has no low stock or back in stock trigger for WooCommerce stores, and on Mailchimp the skill asks you to check the journey builder for each trigger, since it can't read it there.
+- **For store flows (back in stock, low stock, price drop, refill reminders):** Shopify, WooCommerce or Magento connected, or an orders and inventory export. Klaviyo has no low stock or back in stock trigger for WooCommerce stores, and on Mailchimp the skill asks you to check the journey builder for each trigger, since it can't read it there.
 - **For subject lines on one email:** the email itself, and your past campaigns' subject lines with their clicks if you have them (Mailchimp gives them through the connection; from Klaviyo, paste the subject lines).
 
 No email platform connected? The skill still writes the sequence from your brief, and marks the account checks as not read.
@@ -61,7 +61,7 @@ For store flows you also get a product table: sold-out and low-stock items with 
 
 ## What it can do for you
 
-With your yes on the exact payload, it can save each email as a Klaviyo template, or create a draft campaign with the template attached (in Mailchimp: a template, or a draft campaign with its content). It never sends or schedules an email, never sets a flow live and never changes your lists or profiles. InsightfulPipe has no action that creates a Klaviyo flow, so you build the flow from the steps it gives you.
+With your yes on the exact payload, it can save each email as a Klaviyo template, or create a draft campaign with the template attached (in Mailchimp: a template, or a draft campaign with its content). It never sends or schedules an email, never sets a flow live and never changes your lists or profiles. You build the flow in Klaviyo from the steps it gives you.
 
 ## Tips
 

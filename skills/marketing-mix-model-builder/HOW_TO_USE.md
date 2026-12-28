@@ -5,7 +5,7 @@ Hey Claude, I just added the "marketing-mix-model-builder" skill. Build a market
 ## What you need
 
 - **Two years or more of weekly data (three is best):** total sales, orders or leads from every source, plus spend per channel. Paste or upload one weekly table, or let the skill pull it.
-- **Or the InsightfulPipe MCP connected to Claude.** It pulls weekly spend from Google Ads, Meta, Microsoft Ads, LinkedIn, TikTok and Pinterest, and the outcome from Shopify, WooCommerce, Magento, BigQuery, Google Sheets or GA4. Weeks older than an API keeps (Pinterest keeps about 90 days) come from your exports, and so does spend from Snapchat, X, ads in ChatGPT and any channel without a connector.
+- **Or the InsightfulPipe MCP connected to Claude.** It pulls weekly spend from Google Ads, Meta, Microsoft Ads, LinkedIn, TikTok and Pinterest, and the outcome from Shopify, WooCommerce, Magento, BigQuery, Google Sheets or GA4. Weeks older than an API keeps (Pinterest keeps about 90 days) come from your exports, and so does spend from Snapchat, X, ads in ChatGPT and any other channel.
 - **Your promotion and event weeks:** sales, Black Friday, launches, price changes, stockouts.
 - **Any lift tests you've run,** with the channel, dates, the incremental return and its interval. The model is calibrated with them.
 - **Your total budget and limits,** if you want the split to respect them.

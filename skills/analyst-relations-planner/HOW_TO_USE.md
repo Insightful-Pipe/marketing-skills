@@ -10,7 +10,7 @@ Hey Claude, I just added the "analyst-relations-planner" skill. Build our analys
 - **A questionnaire,** if one has arrived, with its word limits.
 - **Optional: the InsightfulPipe MCP** with DataForSEO (to find which evaluations, editions and analysts show up in public news and blogs) and GA4 (for dated website numbers and visits from analyst and review sites). Without them, the skill works from what you paste.
 
-Analyst reports sit behind paywalls and no connector reads them, so report contents and criteria always come from you.
+Analyst reports sit behind paywalls, so report contents and criteria always come from you.
 
 ## Example requests
 

@@ -5,7 +5,7 @@ Hey Claude, I just added the "developer-oss-growth" skill. Build a 90-day growth
 ## What you need
 
 - **A short description of the project:** what it is (library, CLI, API or self-hostable app), the licence, what is open and what is paid, and the step that shows a developer got it working.
-- **Your GitHub numbers, pasted:** stars gained per month, new contributors per month and the median time to the first reply on new issues. GitHub has no connector, and it keeps repository traffic for only 14 days, so paste any traffic snapshots you saved.
+- **Your GitHub numbers, pasted:** stars gained per month, new contributors per month and the median time to the first reply on new issues. GitHub keeps repository traffic for only 14 days, so paste any traffic snapshots you saved.
 - **A signup cohort export** from your product: signups per month, how many reached the activation step within 7 days, and how many paid within 30 days.
 - **Optional, with the InsightfulPipe MCP connected:** GA4 for docs sessions and signups by source, Search Console for the queries your docs rank for, and DataForSEO for developer search demand. Without them, paste the same numbers from exports.
 - **A goal,** if you have one, such as a number of new paying teams a month.

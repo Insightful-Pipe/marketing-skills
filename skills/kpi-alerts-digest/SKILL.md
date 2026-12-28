@@ -15,7 +15,7 @@ You need the InsightfulPipe MCP connected with at least one ad, analytics or sea
 2. **Pick one business.** A brand can hold accounts for several businesses (an agency's clients, test accounts). Group the sources by business using the account names, and ask which business the digest is for when there is more than one. One message never mixes two businesses. If an account's owner is unclear, ask before using it.
 3. Call `query_contexts` with `request="actions_details"` for every action below on each platform you will use, and follow the body shapes it returns.
 4. Ask, and use the defaults if the user doesn't say:
-   - **What to run:** daily digest, alerts only (nothing is sent on a quiet day), health check only, weekly anomaly scan, ROAS alert, weekly client update, or one of the deliveries (reminder, launch note, poll, Notion page). Default: daily digest.
+   - **What to run:** daily digest, alerts only (nothing is sent on a quiet day), health check only, weekly anomaly scan, ROAS alert, weekly client update, or one of the deliveries (launch note, poll, Notion page). Default: daily digest.
    - **Where it goes:** a Slack channel, a Telegram chat, a Notion page, or only shown here. Default: shown here.
    - **The result that matters** (leads, sign-ups, purchases, revenue) and a **target ROAS or CPA** if there is one. Default: GA4 key events and each platform's own conversions, no target.
 
@@ -190,8 +190,7 @@ Only after the user says yes to the exact message, channel and time. Show the fu
 
 | Delivery | Find the target with (read) | Send with (write) | Notes |
 |---|---|---|---|
-| Digest, alert or client update to Slack | `list_conversations` | `post_message` with `body.channel` and `body.text` | The app must be a member of the channel: check `is_member`. If it isn't, offer `join_conversation` (with `body.channel`) for a public channel, or ask the user to invite the app to a private one. A shared client channel gets the client update only. |
-| Report-review reminder in Slack | `list_reminders` (avoid a duplicate) | `add_reminder` with `body.text` and `body.time` | `time` takes a Unix timestamp or natural language such as "every Monday at 9am". In testing, `list_reminders` failed on the bot connection; when it does, ask the user whether the reminder already exists. |
+| Digest, alert or client update to Slack | `list_conversations` | `post_message` with `body.channel` and `body.text` | The app can post to any public channel. For a private one check `is_member`, and if it is false, ask the user to invite the app first. A shared client channel gets the client update only. |
 | Digest or alert to Telegram | `get_chat` with `chat_id` | `send_message` with `body.chat_id`, `body.text` and `body.parse_mode` `HTML` | The bot must be an admin of a channel to post there. |
 | Campaign launch note to Telegram | the paid-media rows: a campaign whose first day with impressions in the window falls in the last 7 days | `send_message` | Say what launched, on which platform, its first days' spend and results. No forecast. |
 | Poll to a Telegram channel | `get_chat` with `chat_id` | `send_poll` with `body.chat_id`, `body.question` and `body.options` (2 to 10) | Question up to 300 characters, each option up to 100. Keep `is_anonymous` true in a channel. The user writes or approves the question; the skill can suggest one from the digest. |

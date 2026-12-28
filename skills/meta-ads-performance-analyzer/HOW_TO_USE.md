@@ -46,6 +46,6 @@ Hey Claude, I just added the "meta-ads-performance-analyzer" skill. Show me cost
 
 - 28 days is the default. Ask for a different length if you need one, and Claude compares it with the same number of days before it. Under 7 days is too short to judge most ad sets.
 - Tell Claude what a result is if your ad sets optimise for something other than what you care about. For example, landing page views when you sell.
-- Learning status is inferred from results and edits, because the connector can't read Meta's learning label. Confirm it in the Delivery column in Ads Manager.
+- Learning status is worked out from results and edits. Confirm it in the Delivery column in Ads Manager.
 - Don't react to one day. Spikes are judged on 3-day stretches, and the last 2 days are never called a spike because conversions are still coming in.
 - Not connected? Paste an ad set and ad export for the last 28 days. Claude runs what it can and marks the rest unknown.

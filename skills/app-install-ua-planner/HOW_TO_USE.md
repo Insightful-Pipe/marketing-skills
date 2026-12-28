@@ -8,7 +8,7 @@ Hey Claude, I just added the "app-install-ua-planner" skill. Plan our paid user 
 - **The share of installs** that start a trial, subscribe or purchase within 7 days.
 - **Your payback day and margin**, and a budget cap for the next 4 weeks. Without them the skill uses day 180 for a subscription app (day 90 otherwise), break-even, and last month's spend plus 20%.
 - **Results by network**, if nothing is connected: spend, installs and day 7 revenue for each network on each platform over the last 28 days of install cohorts, in two 14-day halves.
-- **Optional, the InsightfulPipe MCP** with Google Ads, Meta Ads, TikTok Ads or Snapchat Ads connected. The skill then pulls each network's app campaign spend, installs and optimization goal itself, and reads your App Store and Google Play listings. Apple Ads has no connector; paste its campaign report.
+- **Optional, the InsightfulPipe MCP** with Google Ads, Meta Ads, TikTok Ads or Snapchat Ads connected. The skill then pulls each network's app campaign spend, installs and optimization goal itself, and reads your App Store and Google Play listings. For Apple Ads, paste its campaign report.
 
 ## Example prompts
 

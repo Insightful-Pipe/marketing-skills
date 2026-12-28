@@ -7,7 +7,7 @@ Hey Claude, I just added the "market-sizing" skill. Size our market as TAM, SAM 
 - **Who you sell to and where:** the kinds of business (or customer) you serve and their size, the countries you sell in today and the ones you can't serve yet, and your plans and prices (or average spend per customer).
 - **Any figures you already have:** business or customer counts by segment, a published market figure with its publisher and date, your current customers, new customers in the last 12 months, churn and your sign-up to paid rate.
 - **10 to 40 category search terms** a buyer would type, and your brand terms to leave out.
-- **Optional, with the InsightfulPipe MCP connected:** DataForSEO for search volume by country, Search Console and Google Ads for your share of search and impression share, GA4 for the sign-up rate, and Shopify or WooCommerce for customers and orders if you run a store (the store paths were untested when this skill was built, because no store was connected, and the DataForSEO call returned no data on the login available then; you can paste Keyword Planner volumes instead).
+- **Optional, with the InsightfulPipe MCP connected:** DataForSEO for search volume by country, Search Console and Google Ads for your share of search and impression share, GA4 for the sign-up rate, and Shopify or WooCommerce for customers and orders if you run a store. You can also paste volumes from Keyword Planner.
 - **No connection at all?** Paste the figures. Every step runs the same way, and anything missing is labelled assumed with a wide range.
 
 ## Example requests

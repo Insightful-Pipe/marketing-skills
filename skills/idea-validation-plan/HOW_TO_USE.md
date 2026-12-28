@@ -7,7 +7,7 @@ Hey Claude, I just added the "idea-validation-plan" skill. We're thinking about 
 - **The idea in one sentence, the buyer, and the price.** The rest has defaults the skill states.
 - **Your gross margin and how long a customer may take to pay back,** if you know them. They set the pass and kill lines.
 - **A test budget,** if you have one. The skill tells you what a readable test costs before you spend it.
-- **Optional: the InsightfulPipe MCP** with DataForSEO for search demand and CPC, the ad libraries for who already advertises, and Google Ads, Meta, GA4, Search Console or Google Sheets for the test and the read-out. Without it, paste numbers from Keyword Planner and the Meta Ad Library, and the results from your ad platform and analytics. The DataForSEO calls were checked against the API schema but not run live when this skill was built; if one fails, it asks you for those numbers instead.
+- **Optional: the InsightfulPipe MCP** with DataForSEO for search demand and CPC, the ad libraries for who already advertises, and Google Ads, Meta, GA4, Search Console or Google Sheets for the test and the read-out. Without it, paste numbers from Keyword Planner and the Meta Ad Library, and the results from your ad platform and analytics. If a DataForSEO call fails, it asks you for those numbers instead.
 
 ## Example requests
 

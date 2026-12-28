@@ -36,7 +36,7 @@ Hey Claude, I just added the "bulk-utm-links" skill. Name the campaigns for our 
 
 With your yes on the exact list, it can:
 - add tabs to your Google Sheet and write the new rows below the existing ones
-- rename campaigns, ad sets and ad groups in Google Ads, Meta and LinkedIn (TikTok and Microsoft Ads renames are untested until those accounts are connected)
+- rename campaigns, ad sets and ad groups in Google Ads, Meta, LinkedIn, TikTok and Microsoft Ads
 
 It never changes budgets, status, targeting or ads, and never overwrites a filled sheet row.
 

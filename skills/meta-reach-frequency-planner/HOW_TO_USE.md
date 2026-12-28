@@ -39,7 +39,7 @@ With your yes on the exact change, and a Read & Write connection, it can:
 - lower an ad set's budget or move its end date
 - pause an ad set
 
-It can't change the cap on an existing ad set, set a weekly target frequency, book a reservation or start a brand lift study through the connector, so it gives you the Ads Manager steps for those.
+For the cap on an existing ad set, a weekly target frequency, a reservation or a brand lift study, it gives you the steps in Ads Manager.
 
 ## Tips
 

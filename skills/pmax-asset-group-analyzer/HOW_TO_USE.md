@@ -47,7 +47,7 @@ With your yes on the exact change, it can:
 - upload images or add YouTube videos and link them to an asset group, then unlink the asset they replace
 - create a new asset group, or pause, rename or re-point one
 - merge thin asset groups: create one combined group, then pause the old ones
-- add negative keywords to a PMax campaign (not yet tested there; if Google refuses, it tells you the Google Ads route)
+- add negative keywords to a PMax campaign (if Google refuses, it tells you the way in Google Ads)
 - create the drafted campaign (always paused), then set its bidding, locations and audiences
 
 Brand exclusions, placement exclusions and account-level negative lists stay in Google Ads; the skill tells you where. It never changes budgets or bidding on a live campaign.

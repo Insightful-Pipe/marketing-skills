@@ -5,7 +5,7 @@ Hey Claude, I just added the "meta-business-portfolio-audit" skill. Audit my Met
 ## What you need
 
 - **The InsightfulPipe MCP connected to Claude, with Meta Ads added.** The skill reads your ad accounts, the business that owns each one, their Pages and Instagram accounts, datasets (pixels), catalogs, campaigns and the activity log itself. Without a connection, paste or describe the same things from Business settings and it runs the same checks.
-- **Your People and Partners lists** from Business settings, Users. Meta doesn't give these to the connector, so without them the access review is marked unknown.
+- **Your People and Partners lists** from Business settings, Users. Without them the access review is marked unknown.
 - **Who should have access:** the people and agencies you expect, who should hold full control, and anyone who has left.
 - **If you think you were hacked:** the day you first noticed something odd, and the changes you made yourself in the last two weeks.
 

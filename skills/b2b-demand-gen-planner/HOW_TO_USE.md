@@ -7,7 +7,7 @@ Hey Claude, I just added the "b2b-demand-gen-planner" skill. We need $560k of ne
 - **The target:** new revenue and the window it must close in, plus your gross margin if you want payback.
 - **CRM numbers** (HubSpot, Salesforce, Pipedrive or any CRM), pasted, uploaded or in a Google Sheet: won and lost opportunities in the last 12 months with won value and cycle length (opportunity to won, and lead to won); open opportunities expected to close in the window; and leads by source with how many became MQL, SQL and opportunity.
 - **Outbound numbers,** if you do outbound: contacts, positive replies, meetings booked and held, and opportunities in the last 90 days, plus SDR count, pace, capacity and cost.
-- **Costs for channels with no connector,** such as review site profiles, content or events.
+- **Costs of your other channels,** such as review site profiles, content or events.
 - **Your assets per stage:** demo and pricing pages, case studies, calculators, guides, webinars, outbound triggers.
 - **Optional, through the InsightfulPipe MCP:** Google Ads, Microsoft Ads, LinkedIn Ads, Meta Ads, GA4, Search Console, DataForSEO and Google Sheets.
 

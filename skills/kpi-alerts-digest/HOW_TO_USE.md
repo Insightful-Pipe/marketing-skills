@@ -25,8 +25,8 @@ Hey Claude, I just added the "kpi-alerts-digest" skill. Scan last week against t
 **Weekly client update**
 Hey Claude, I just added the "kpi-alerts-digest" skill. Write this week's update for the client's shared Slack channel. Keep it client-friendly.
 
-**Reminder, launch note, poll or meeting page**
-Hey Claude, I just added the "kpi-alerts-digest" skill. Set a Slack reminder to review the weekly report every Monday at 9am, and make a Notion page for Tuesday's marketing meeting with this week's KPIs.
+**Launch note, poll or meeting page**
+Hey Claude, I just added the "kpi-alerts-digest" skill. Make a Notion page for Tuesday's marketing meeting with this week's KPIs, and draft a launch note for our Telegram channel about the campaign that started this week.
 
 ## What you get
 
@@ -39,8 +39,7 @@ Hey Claude, I just added the "kpi-alerts-digest" skill. Set a Slack reminder to 
 ## What it can do for you
 
 With your yes on the exact message and channel, it can:
-- join a public Slack channel, then post a digest, alert or client update there
-- set a Slack reminder to review a report
+- post a digest, alert or client update to a Slack channel
 - send a digest, alert or campaign launch note to a Telegram chat
 - send a poll to a Telegram channel
 - create a Notion meeting notes page with a KPI snapshot

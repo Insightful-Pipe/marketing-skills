@@ -174,8 +174,7 @@ Only after the user says yes to the exact list. Show each payload first, then re
 | Facebook Page | `schedule_facebook_post` | Pass the URL as `link`. A link post can't carry media. |
 | X | `schedule_x_post` | Each link counts as 23 characters toward 280. |
 | Dev.to | `schedule_devto_post` | Needs `post_title`, `content` (Markdown) and `canonical_url`. |
-| Hashnode | `schedule_hashnode_post` | Needs `post_title`, `publication`, `content` and `canonical_url`. Publishing needs a Pro plan on the publication. |
-| The brand's own Slack or Discord community | `schedule_slack_message`, `schedule_discord_message` | Needs the `channel` id. |
+| The brand's own Slack community | `schedule_slack_message` | Needs the `channel` id. |
 
 Every call needs `brand_id`, a `scheduled_at` with an explicit UTC offset, `status: "draft"` unless the user says to schedule directly, and an `idempotency_key` such as `dist-<slug>-linkedin-2026-11-03`, so a retry can't post twice.
 

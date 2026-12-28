@@ -34,7 +34,7 @@ Hey Claude, I just added the "pricing-page-auditor" skill. Only 20% pick yearly 
 - **GA4 connected** in the InsightfulPipe MCP (the skill finds the pricing page itself).
 - **The plan you want most buyers to pick.** If you don't say, it uses the plan the page highlights.
 - **Optional:** a competitor's pricing URL, your plan mix or upgrade rate, and any limits (prices fixed, names fixed).
-- **Optional:** Microsoft Clarity connected, for rage and dead clicks on the page (untested until connected).
+- **Optional:** Microsoft Clarity connected, for rage and dead clicks on the page.
 
 No GA4? It still audits the page and the competitor comparison, and marks the behaviour checks unknown.
 

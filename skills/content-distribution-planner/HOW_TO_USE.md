@@ -39,7 +39,7 @@ Hey Claude, I just added the "content-distribution-planner" skill. It's day 7 fo
 
 ## What it can change for you
 
-With your yes on the exact list, it can book the LinkedIn, Facebook, X, Dev.to, Hashnode, Slack and Discord slots in the InsightfulPipe Social Media Scheduler, as drafts unless you say otherwise. It never sends your newsletter, posts in communities, emails partners or starts a paid boost. Those stay with you.
+With your yes on the exact list, it can book the LinkedIn, Facebook, X, Dev.to and Slack slots in the InsightfulPipe Social Media Scheduler, as drafts unless you say otherwise. It never sends your newsletter, posts in communities, emails partners or starts a paid boost. Those stay with you.
 
 ## Tips
 

@@ -10,7 +10,7 @@ Hey Claude, I just added the "checkout-cro-auditor" skill. Audit my store's chec
   - **GA4** for each checkout step by device and browser
   - **Shopify, WooCommerce or Magento** for your orders, abandoned checkouts, delivery rates and policies (these run as soon as a store is connected; they haven't had a live test run yet)
   - **PageSpeed Insights** for how fast your cart loads on a phone
-  - **Microsoft Clarity**, optional, for rage clicks on a step that's already flagged (untested until a Clarity project is connected)
+  - **Microsoft Clarity**, optional, for rage clicks on a step that's already flagged
 
 No connection? Paste a funnel table (sessions at cart, checkout start, delivery, payment and purchase, by device if you have it), your order count and delivery rates, and share the screenshots. The skill audits what you give it and marks the rest not checked.
 

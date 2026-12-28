@@ -5,7 +5,7 @@ Hey Claude, I just added the "podcast-strategy-planner" skill. Review our podcas
 ## What you need
 
 - **Your episode list:** title, release date, length, and the theme and guest of each episode. A pasted list is fine.
-- **Your podcast host's stats:** downloads per episode at 7 and 30 days, as a CSV export or pasted. No connector reads audio app or host stats, so this part always comes from you.
+- **Your podcast host's stats:** downloads per episode at 7 and 30 days, as a CSV export or pasted. This part always comes from you.
 - **Apple Podcasts Connect and Spotify for Creators numbers,** if you have them: average consumption per episode and followers gained a month.
 - **Your goal and audience:** what the show is for (leads, authority, product use) and who it is for.
 - **Your hours:** hours a month for the show and hours per episode.

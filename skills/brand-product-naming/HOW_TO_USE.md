@@ -8,7 +8,7 @@ Hey Claude, I just added the "brand-product-naming" skill. Help me name our new 
 - **Your must-haves,** if any: a .com, an App Store or Google Play listing, an X handle.
 - **Names you already like.** They go into the list and get the same test as the rest.
 
-**Optional, for live clash checks:** the InsightfulPipe MCP connected to Claude. DataForSEO shows who already uses each name on Google, how many people search the word each month, and, for the top 3 names, which domains with the name are registered. The domain check is built in. App Store and Google Play search ran on live data when this skill was built, though the InsightfulPipe site still lists both as coming soon; if your connection doesn't offer them, the skill gives you those two searches as a checklist. X shows whether the handle is taken; that call is billed to your own X developer account, so the skill asks first.
+**Optional, for live clash checks:** the InsightfulPipe MCP connected to Claude. DataForSEO shows who already uses each name on Google, how many people search the word each month, and, for the top 3 names, which domains with the name are registered. The domain check is built in. App Store and Google Play search show the apps with the same name; if your connection doesn't offer them, the skill gives you those two searches as a checklist. X shows whether the handle is taken; that call is billed to your own X developer account, so the skill asks first.
 
 No connection? The skill runs the brief, the long list and the scores the same way, then gives you a short checklist for each shortlisted name and scores what you paste back.
 

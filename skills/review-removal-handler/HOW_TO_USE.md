@@ -8,7 +8,7 @@ Hey Claude, I just added the "review-removal-handler" skill. We got a pile of 1-
 - **Your records, if you can check them.** A job log, booking system or order list by date. "Not our customer" only counts when the records back it up.
 - **Anything you already know** about a reviewer, such as a former employee or a competitor. The skill labels it as your statement.
 
-Yelp and Amazon reviews are always pasted: there's no connector for them. Amazon doesn't let sellers reply to product reviews, so an Amazon review gets a report or keep verdict and no reply.
+Paste Yelp and Amazon reviews. Amazon doesn't let sellers reply to product reviews, so an Amazon review gets a report or keep verdict and no reply.
 
 ## Example requests
 

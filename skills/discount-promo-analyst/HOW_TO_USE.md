@@ -41,7 +41,7 @@ With your yes on the exact change, and a Read & Write connection, it can:
 - create a Klaviyo coupon and upload unique codes to it
 - post a public sale or code as a Merchant Center promotion
 
-Shopify discounts can't be created or changed through the connector, so for Shopify it writes out the exact admin steps.
+For Shopify discounts it writes out the exact steps in the admin.
 
 ## Tips
 

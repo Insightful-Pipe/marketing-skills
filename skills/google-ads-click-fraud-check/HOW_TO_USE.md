@@ -37,7 +37,7 @@ With your yes on the exact change, it can:
 - switch search partners off on a campaign
 - switch a campaign's location matching to people in or regularly in your area
 
-Placement exclusions, IP exclusions and the investigation request are handed to you ready to paste, because the connector can't write them.
+Placement exclusions, IP exclusions and the investigation request are handed to you ready to paste.
 
 ## Tips
 

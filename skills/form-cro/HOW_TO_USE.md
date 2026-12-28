@@ -8,7 +8,7 @@ Hey Claude, I just added the "form-cro" skill. Audit the demo request form on my
 - **The form's page URL,** if GA4 doesn't already log `form_start` on it.
 - **Which fields your team actually uses after a submit,** and whether anyone phones leads. Without that, the skill marks those fields "check with sales" instead of cutting them.
 - **Any field you must keep for legal or policy reasons** (consent boxes, licence or eligibility questions), and, if you know them, what a lead is worth and whether you have field-level analytics. All three are optional; the skill says when it went without them.
-- Optional: PageSpeed Insights and Screenshot (what the form looks like on mobile, and accessibility problems), Google Tag Manager (duplicate lead triggers) and Microsoft Clarity (behaviour hints; untested until a Clarity project is connected).
+- Optional: PageSpeed Insights and Screenshot (what the form looks like on mobile, and accessibility problems), Google Tag Manager (duplicate lead triggers) and Microsoft Clarity (behaviour hints).
 
 No connection? Paste the form's HTML or list its fields, plus your form views and submissions if you have them. The skill audits the fields and marks the rest unknown.
 

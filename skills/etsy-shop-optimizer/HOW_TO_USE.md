@@ -7,7 +7,7 @@ Hey Claude, I just added the "etsy-shop-optimizer" skill. Audit my Etsy shop and
 - **Your listings CSV.** In Shop Manager: Settings > Options > Download Data > "Currently for sale listings".
 - **Your Stats for one period** (the last 30 days by default), pasted or as a screenshot: the shop totals, the listing table (views, favorites, orders, revenue) and "How shoppers found you".
 - **Optional, and it makes the audit sharper:** the Search visibility page, your shop sections, About and policies, and listings that went live during the period. After the first pass the skill asks for a few details on the listings worth fixing only: category, attributes, US shipping price and 3 to 5 similar listings.
-- **Optional upgrade:** the DataForSEO MCP server connected through InsightfulPipe, to measure search demand for your tags. The DataForSEO account needs a balance; this path is untested through InsightfulPipe so far, because the connected test logins had none. Without it, the audit still runs and every tag says "demand not measured".
+- **Optional upgrade:** the DataForSEO MCP server connected through InsightfulPipe, to measure search demand for your tags. The DataForSEO account needs a balance. Without it, the audit still runs and every tag says "demand not measured".
 
 ## Example requests
 

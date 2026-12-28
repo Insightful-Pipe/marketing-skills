@@ -53,6 +53,6 @@ It never edits your website; page changes come as exact instructions.
 ## Tips
 
 - Some sites block automated page checks. The report marks those checks unknown instead of failing them; send a phone and a desktop screenshot of the page to finish them.
-- The page reads (screenshots, headings, speed) had not yet returned data on a live run when the skill was built; if they fail, the report says so, keeps the ad-side checks and asks for screenshots.
+- If a page can't be read (screenshots, headings, speed), the report says so, keeps the ad-side checks and asks for screenshots.
 - Run it after any new landing page or campaign launch, and whenever Google's landing page rating drops.
 - On LinkedIn Ads, give the landing page URL and ad copy: the API only shares a reference to the sponsored post.
